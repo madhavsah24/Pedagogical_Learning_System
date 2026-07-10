@@ -1,0 +1,122 @@
+[
+  {
+    "chunk_id": "US10000000_chunk_0",
+    "complexity_score": 0.3070484949832776,
+    "level": "simple",
+    "breakdown": {
+      "lexical_diversity": 0.8043478260869565,
+      "sentence_length": 0.020000000000000018,
+      "technical_density": 0.40384615384615385,
+      "syntactic_complexity": 0.0,
+      "overall": 0.3070484949832776
+    }
+  },
+  {
+    "chunk_id": "US10000001_chunk_0",
+    "complexity_score": 0.2880677154582763,
+    "level": "simple",
+    "breakdown": {
+      "lexical_diversity": 0.9069767441860465,
+      "sentence_length": 0.009999999999999964,
+      "technical_density": 0.23529411764705882,
+      "syntactic_complexity": 0.0,
+      "overall": 0.2880677154582763
+    }
+  },
+  {
+    "chunk_id": "US10000002_chunk_0",
+    "complexity_score": 0.29333333333333333,
+    "level": "simple",
+    "breakdown": {
+      "lexical_diversity": 0.9111111111111111,
+      "sentence_length": 0.040000000000000036,
+      "technical_density": 0.2222222222222222,
+      "syntactic_complexity": 0.0,
+      "overall": 0.29333333333333333
+    }
+  },
+  {
+    "chunk_id": "US10000003_chunk_0",
+    "complexity_score": 0.27000700280112044,
+    "level": "simple",
+    "breakdown": {
+      "lexical_diversity": 0.9523809523809523,
+      "sentence_length": 0.009999999999999964,
+      "technical_density": 0.11764705882352941,
+      "syntactic_complexity": 0.0,
+      "overall": 0.27000700280112044
+    }
+  },
+  {
+    "chunk_id": "US10000004_chunk_0",
+    "complexity_score": 0.31727272727272726,
+    "level": "simple",
+    "breakdown": {
+      "lexical_diversity": 0.9090909090909091,
+      "sentence_length": 0.0,
+      "technical_density": 0.36,
+      "syntactic_complexity": 0.0,
+      "overall": 0.31727272727272726
+    }
+  },
+  {
+    "chunk_id": "US10000005_chunk_0",
+    "complexity_score": 0.3070484949832776,
+    "level": "simple",
+    "breakdown": {
+      "lexical_diversity": 0.8043478260869565,
+      "sentence_length": 0.020000000000000018,
+      "technical_density": 0.40384615384615385,
+      "syntactic_complexity": 0.0,
+      "overall": 0.3070484949832776
+    }
+  },
+  {
+    "chunk_id": "US10000006_chunk_0",
+    "complexity_score": 0.2880677154582763,
+    "level": "simple",
+    "breakdown": {
+      "lexical_diversity": 0.9069767441860465,
+      "sentence_length": 0.009999999999999964,
+      "technical_density": 0.23529411764705882,
+      "syntactic_complexity": 0.0,
+      "overall": 0.2880677154582763
+    }
+  },
+  {
+    "chunk_id": "US10000007_chunk_0",
+    "complexity_score": 0.29333333333333333,
+    "level": "simple",
+    "breakdown": {
+      "lexical_diversity": 0.9111111111111111,
+      "sentence_length": 0.040000000000000036,
+      "technical_density": 0.2222222222222222,
+      "syntactic_complexity": 0.0,
+      "overall": 0.29333333333333333
+    }
+  },
+  {
+    "chunk_id": "US10000008_chunk_0",
+    "complexity_score": 0.27000700280112044,
+    "level": "simple",
+    "breakdown": {
+      "lexical_diversity": 0.9523809523809523,
+      "sentence_length": 0.009999999999999964,
+      "technical_density": 0.11764705882352941,
+      "syntactic_complexity": 0.0,
+      "overall": 0.27000700280112044
+    }
+  },
+  {
+    "chunk_id": "US10000009_chunk_0",
+    "complexity_score": 0.31727272727272726,
+    "level": "simple",
+    "breakdown": {
+      "lexical_diversity": 0.9090909090909091,
+      "sentence_length": 0.0,
+      "technical_density": 0.36,
+      "syntactic_complexity": 0.0,
+      "overall": 0.31727272727272726
+    }
+  }
+]

@@ -1,0 +1,129 @@
+[2025-11-10 00:49:26] INFO: ============================================================
+[2025-11-10 00:49:26] INFO: STARTING PERSONALIZED PATENT QUESTION GENERATOR
+[2025-11-10 00:49:26] INFO: ============================================================
+[2025-11-10 00:49:26] INFO: Project: Pedagogically Aligned Question Generation with Personalized Learning
+[2025-11-10 00:49:26] INFO: Novel Features: Adaptive models, learner profiling, misconception detection
+[2025-11-10 00:49:26] INFO: Checking dependencies...
+[2025-11-10 00:49:28] DEBUG: ✓ torch found
+[2025-11-10 00:49:29] DEBUG: ✓ transformers found
+[2025-11-10 00:49:30] DEBUG: ✓ nltk found
+[2025-11-10 00:49:30] DEBUG: ✓ sklearn found
+[2025-11-10 00:49:30] DEBUG: ✓ numpy found
+[2025-11-10 00:49:30] DEBUG: ✓ pandas found
+[2025-11-10 00:49:30] DEBUG: ✓ rouge_score found
+[2025-11-10 00:49:33] DEBUG: ✓ sentence_transformers found
+[2025-11-10 00:49:33] DEBUG: ✓ streamlit found
+[2025-11-10 00:49:33] DEBUG: ✓ plotly found
+[2025-11-10 00:49:33] DEBUG: ✓ requests found
+[2025-11-10 00:49:33] DEBUG: ✓ sentencepiece found
+[2025-11-10 00:49:33] INFO: All dependencies satisfied ✓
+[2025-11-10 00:49:33] INFO: 
+Starting Week 1...
+[2025-11-10 00:49:33] INFO: ============================================================
+[2025-11-10 00:49:33] INFO: WEEK 1: Data Collection and Preprocessing
+[2025-11-10 00:49:33] INFO: ============================================================
+[2025-11-10 00:49:33] INFO: Executing data collection and preprocessing script...
+[2025-11-10 00:49:33] INFO: Week 1 completed: Dataset created with 100 patents
+[2025-11-10 00:49:33] INFO: Week 1 completed successfully ✓
+[2025-11-10 00:49:33] INFO: 
+Starting Week 2...
+[2025-11-10 00:49:33] INFO: ============================================================
+[2025-11-10 00:49:33] INFO: WEEK 2: Novel Adaptive Pedagogical NLP Model
+[2025-11-10 00:49:33] INFO: ============================================================
+[2025-11-10 00:49:33] INFO: Step 1: Initializing complexity analyzer...
+[2025-11-10 00:49:33] INFO: Sample text complexity score: 0.52
+[2025-11-10 00:49:33] INFO: Step 2: Initializing adaptive template generator...
+[2025-11-10 00:49:33] INFO: Generated 3 adaptive templates
+[2025-11-10 00:49:33] INFO: Step 3: Loading novel pedagogical model...
+[2025-11-10 00:49:37] INFO: Novel Adaptive Pedagogical Model ready
+[2025-11-10 00:49:37] INFO: Week 2 completed: Adaptive model framework established
+[2025-11-10 00:49:37] INFO: Week 2 completed successfully ✓
+[2025-11-10 00:49:37] INFO: 
+Starting Week 2.5...
+[2025-11-10 00:49:37] INFO: ============================================================
+[2025-11-10 00:49:37] INFO: WEEK 2.5: Learner Modeling and Personalization
+[2025-11-10 00:49:37] INFO: ============================================================
+[2025-11-10 00:49:37] INFO: Step 1: Creating sample learner profiles...
+[2025-11-10 00:49:37] INFO: Created 3 sample learner profiles
+[2025-11-10 00:49:37] INFO: Step 2: Simulating learning activities...
+[2025-11-10 00:49:37] INFO: Learner mastery (Beginner): 1.00
+[2025-11-10 00:49:37] INFO: Learner gaps: ['patent_process']
+[2025-11-10 00:49:37] INFO: Step 3: Initializing adaptive sequencer...
+[2025-11-10 00:49:37] INFO: Adaptive question sequencer ready
+[2025-11-10 00:49:37] INFO: Step 4: Testing misconception detection...
+[2025-11-10 00:49:37] INFO: Misconception detector initialized
+[2025-11-10 00:49:37] INFO: Week 2.5 completed: Personalization framework established
+[2025-11-10 00:49:37] INFO: Week 2.5 completed successfully ✓
+[2025-11-10 00:49:37] INFO: 
+Starting Week 3...
+[2025-11-10 00:49:37] INFO: ============================================================
+[2025-11-10 00:49:37] INFO: WEEK 3: Enhanced Pedagogical Alignment with MCQ
+[2025-11-10 00:49:37] INFO: ============================================================
+[2025-11-10 00:49:37] INFO: Step 1: Testing difficulty classifier...
+[2025-11-10 00:49:37] INFO: Question: What is a patent?... -> Beginner
+[2025-11-10 00:49:37] INFO: Question: How does the prior art search process wo... -> Intermediate
+[2025-11-10 00:49:37] INFO: Question: Design an optimal patent examination str... -> Advanced
+[2025-11-10 00:49:37] INFO: Step 2: Testing pedagogical pipeline...
+[2025-11-10 00:49:42] INFO: Generated 8 pedagogically aligned questions
+[2025-11-10 00:49:42] INFO: Week 3 completed: Pedagogical alignment framework enhanced
+[2025-11-10 00:49:42] INFO: Week 3 completed successfully ✓
+[2025-11-10 00:49:42] INFO: 
+Starting Week 4...
+[2025-11-10 00:49:42] INFO: ============================================================
+[2025-11-10 00:49:42] INFO: WEEK 4: Comprehensive Evaluation and Personalized Demo
+[2025-11-10 00:49:42] INFO: ============================================================
+[2025-11-10 00:49:43] INFO: Step 1: Running comprehensive evaluation...
+[2025-11-10 00:49:55] INFO: Comprehensive evaluation completed
+[2025-11-10 00:49:55] INFO: Step 2: Demo applications ready:
+[2025-11-10 00:49:55] INFO:   - Personalized Learning Interface
+[2025-11-10 00:49:55] INFO:   - Adaptive Question Generation
+[2025-11-10 00:49:55] INFO:   - Learner Progress Tracking
+[2025-11-10 00:49:55] INFO:   - Misconception Analysis
+[2025-11-10 00:49:55] INFO: To launch the personalized demo, run:
+[2025-11-10 00:49:55] INFO:   streamlit run personalized_learning_demo.py
+[2025-11-10 00:49:55] INFO: Week 4 completed: System ready for deployment
+[2025-11-10 00:49:55] INFO: Week 4 completed successfully ✓
+[2025-11-10 00:49:55] INFO: 
+Starting Week 5...
+[2025-11-10 00:49:55] INFO: ============================================================
+[2025-11-10 00:49:55] INFO: WEEK 5: Novel Features Enhancement
+[2025-11-10 00:49:55] INFO: ============================================================
+[2025-11-10 00:49:55] INFO: Step 1: Initializing Ultra-Novel System...
+[2025-11-10 00:49:55] INFO: This includes 14 cutting-edge features:
+[2025-11-10 00:49:55] INFO:   - Multi-Modal Learning
+[2025-11-10 00:49:55] INFO:   - Contrastive Learning
+[2025-11-10 00:49:55] INFO:   - Meta-Learning (MAML)
+[2025-11-10 00:49:55] INFO:   - Cognitive State Tracking
+[2025-11-10 00:49:55] INFO:   - Knowledge Graphs
+[2025-11-10 00:49:55] INFO:   - Neural Architecture Search
+[2025-11-10 00:49:55] INFO:   - RL Sequencing
+[2025-11-10 00:49:55] INFO:   - Transfer Learning
+[2025-11-10 00:49:55] INFO:   - Adversarial Generation
+[2025-11-10 00:49:55] INFO:   - Curriculum Learning
+[2025-11-10 00:49:55] INFO:   - Explainable AI
+[2025-11-10 00:49:55] INFO:   - Peer Learning Network
+[2025-11-10 00:49:55] INFO:   - Emotion-Aware Adaptation
+[2025-11-10 00:49:55] INFO:   - IRT Calibration
+[2025-11-10 00:49:55] INFO: 
+Step 2: Running comprehensive demo...
+[2025-11-10 00:50:01] INFO: 
+Week 5 completed: Novel features demonstrated successfully
+[2025-11-10 00:50:01] INFO: Week 5 completed successfully ✓
+[2025-11-10 00:50:01] INFO: 
+============================================================
+[2025-11-10 00:50:01] INFO: PROJECT COMPLETED SUCCESSFULLY!
+[2025-11-10 00:50:01] INFO: ============================================================
+[2025-11-10 00:50:01] INFO: 
+Deliverables:
+[2025-11-10 00:50:01] INFO: ✓ Dataset: 100 patent documents with pedagogical annotations
+[2025-11-10 00:50:01] INFO: ✓ Novel Model: Adaptive Pedagogical NLP with complexity analysis
+[2025-11-10 00:50:01] INFO: ✓ Personalization: Learner profiling and adaptive sequencing
+[2025-11-10 00:50:01] INFO: ✓ Pedagogy: Bloom's taxonomy alignment and MCQ generation
+[2025-11-10 00:50:01] INFO: ✓ Evaluation: Automatic and human evaluation frameworks
+[2025-11-10 00:50:01] INFO: 
+Key Innovations:
+[2025-11-10 00:50:01] INFO: • Context-aware difficulty prediction
+[2025-11-10 00:50:01] INFO: • Adaptive question template morphing
+[2025-11-10 00:50:01] INFO: • Cognitive load optimization
+[2025-11-10 00:50:01] INFO: • Misconception detection and remediation
+[2025-11-10 00:50:01] INFO: • Spaced retrieval scheduling

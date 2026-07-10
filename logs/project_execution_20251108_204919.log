@@ -1,0 +1,42 @@
+[2025-11-08 20:49:19] INFO: ============================================================
+[2025-11-08 20:49:19] INFO: STARTING PERSONALIZED PATENT QUESTION GENERATOR
+[2025-11-08 20:49:19] INFO: ============================================================
+[2025-11-08 20:49:19] INFO: Project: Pedagogically Aligned Question Generation with Personalized Learning
+[2025-11-08 20:49:19] INFO: Novel Features: Adaptive models, learner profiling, misconception detection
+[2025-11-08 20:49:19] INFO: Checking dependencies...
+[2025-11-08 20:49:27] DEBUG: ✓ torch found
+[2025-11-08 20:50:00] DEBUG: ✓ transformers found
+[2025-11-08 20:50:07] DEBUG: ✓ nltk found
+[2025-11-08 20:50:07] DEBUG: ✓ sklearn found
+[2025-11-08 20:50:07] DEBUG: ✓ numpy found
+[2025-11-08 20:50:07] DEBUG: ✓ pandas found
+[2025-11-08 20:50:07] DEBUG: ✓ rouge_score found
+[2025-11-08 20:50:13] DEBUG: ✓ sentence_transformers found
+[2025-11-08 20:50:14] DEBUG: ✓ streamlit found
+[2025-11-08 20:50:14] DEBUG: ✓ plotly found
+[2025-11-08 20:50:14] DEBUG: ✓ requests found
+[2025-11-08 20:50:14] INFO: All dependencies satisfied ✓
+[2025-11-08 20:50:14] INFO: 
+Starting Week 1...
+[2025-11-08 20:50:14] INFO: ============================================================
+[2025-11-08 20:50:14] INFO: WEEK 1: Data Collection and Preprocessing
+[2025-11-08 20:50:14] INFO: ============================================================
+[2025-11-08 20:50:14] INFO: Executing data collection and preprocessing script...
+[2025-11-08 20:50:14] INFO: Week 1 completed: Dataset created with 100 patents
+[2025-11-08 20:50:14] INFO: Week 1 completed successfully ✓
+[2025-11-08 20:50:14] INFO: 
+Starting Week 2...
+[2025-11-08 20:50:14] INFO: ============================================================
+[2025-11-08 20:50:14] INFO: WEEK 2: Novel Adaptive Pedagogical NLP Model
+[2025-11-08 20:50:14] INFO: ============================================================
+[2025-11-08 20:50:14] INFO: Step 1: Initializing complexity analyzer...
+[2025-11-08 20:50:14] INFO: Sample text complexity score: 0.52
+[2025-11-08 20:50:14] INFO: Step 2: Initializing adaptive template generator...
+[2025-11-08 20:50:14] INFO: Generated 3 adaptive templates
+[2025-11-08 20:50:14] INFO: Step 3: Loading novel pedagogical model...
+[2025-11-08 20:50:14] ERROR: Week 2 failed: 
+T5Tokenizer requires the SentencePiece library but it was not found in your environment. Check out the instructions on the
+installation page of its repo: https://github.com/google/sentencepiece#installation and follow the ones
+that match your environment. Please note that you may need to restart your runtime after installation.
+
+[2025-11-08 20:50:14] ERROR: Week 2 failed ✗

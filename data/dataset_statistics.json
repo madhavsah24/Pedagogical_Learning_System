@@ -1,0 +1,9 @@
+{
+  "total_patents": 50,
+  "total_chunks": 50,
+  "total_questions": 150,
+  "avg_chunk_length": 50.4,
+  "train_size": 40,
+  "val_size": 10,
+  "created_at": "2025-10-18T00:46:31.753045"
+}

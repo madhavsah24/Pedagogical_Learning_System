@@ -1,0 +1,13 @@
+[2025-10-12 03:42:53] INFO: ============================================================
+[2025-10-12 03:42:53] INFO: WEEK 2: Novel Adaptive Pedagogical NLP Model
+[2025-10-12 03:42:53] INFO: ============================================================
+[2025-10-12 03:43:07] INFO: Step 1: Initializing complexity analyzer...
+[2025-10-12 03:43:07] INFO: Sample text complexity score: 0.52
+[2025-10-12 03:43:07] INFO: Step 2: Initializing adaptive template generator...
+[2025-10-12 03:43:07] INFO: Generated 3 adaptive templates
+[2025-10-12 03:43:07] INFO: Step 3: Loading novel pedagogical model...
+[2025-10-12 03:43:07] ERROR: Week 2 failed: 
+T5Tokenizer requires the SentencePiece library but it was not found in your environment. Check out the instructions on the
+installation page of its repo: https://github.com/google/sentencepiece#installation and follow the ones
+that match your environment. Please note that you may need to restart your runtime after installation.
+

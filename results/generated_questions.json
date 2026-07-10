@@ -1,0 +1,92 @@
+[
+  {
+    "question": "What is the purpose of Deep?",
+    "bloom_level": "UNDERSTAND",
+    "difficulty": "Beginner",
+    "entity": "Deep",
+    "validated": true,
+    "validation_attempts": 4,
+    "chunk_id": "US10000000_chunk_0"
+  },
+  {
+    "question": "What are the key differences between Components and alternatives?",
+    "bloom_level": "ANALYZE",
+    "difficulty": "Intermediate",
+    "entity": "Components",
+    "validated": true,
+    "validation_attempts": 1,
+    "chunk_id": "US10000000_chunk_0"
+  },
+  {
+    "question": "What are the key differences between Components and alternatives?",
+    "bloom_level": "ANALYZE",
+    "difficulty": "Intermediate",
+    "entity": "Components",
+    "validated": true,
+    "validation_attempts": 1,
+    "chunk_id": "US10000000_chunk_0"
+  },
+  {
+    "question": "How would you implement Advanced?",
+    "bloom_level": "APPLY",
+    "difficulty": "Intermediate",
+    "entity": "Advanced",
+    "validated": true,
+    "validation_attempts": 2,
+    "chunk_id": "US10000001_chunk_0"
+  },
+  {
+    "question": "What is the purpose of Machine?",
+    "bloom_level": "UNDERSTAND",
+    "difficulty": "Beginner",
+    "entity": "Machine",
+    "validated": true,
+    "validation_attempts": 1,
+    "chunk_id": "US10000002_chunk_0"
+  },
+  {
+    "question": "How would you implement system?",
+    "bloom_level": "APPLY",
+    "difficulty": "Intermediate",
+    "entity": "system",
+    "validated": true,
+    "validation_attempts": 2,
+    "chunk_id": "US10000002_chunk_0"
+  },
+  {
+    "question": "What are the key differences between system and alternatives?",
+    "bloom_level": "ANALYZE",
+    "difficulty": "Intermediate",
+    "entity": "system",
+    "validated": true,
+    "validation_attempts": 4,
+    "chunk_id": "US10000002_chunk_0"
+  },
+  {
+    "question": "What are the key differences between The and alternatives?",
+    "bloom_level": "ANALYZE",
+    "difficulty": "Intermediate",
+    "entity": "The",
+    "validated": true,
+    "validation_attempts": 3,
+    "chunk_id": "US10000003_chunk_0"
+  },
+  {
+    "question": "How would you implement Components?",
+    "bloom_level": "APPLY",
+    "difficulty": "Intermediate",
+    "entity": "Components",
+    "validated": true,
+    "validation_attempts": 4,
+    "chunk_id": "US10000003_chunk_0"
+  },
+  {
+    "question": "What is the purpose of Artificial?",
+    "bloom_level": "UNDERSTAND",
+    "difficulty": "Beginner",
+    "entity": "Artificial",
+    "validated": true,
+    "validation_attempts": 3,
+    "chunk_id": "US10000004_chunk_0"
+  }
+]

@@ -1,0 +1,1242 @@
+[
+  {
+    "chunk_id": "US10000000_chunk_0",
+    "patent_id": "US10000000",
+    "patent_title": "Machine Learning System for Patent Analysis",
+    "text": "A machine learning system comprises neural networks \n            processing patent documents to extract technical features. The system \n            includes natural language processing components analyzing patent texts. Deep learning algorithms improve classification accuracy. The system \n            processes large datasets and generates technology trend insights. Components include preprocessing modules, feature extraction algorithms, \n            classification networks, and visualization tools..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.729798",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000001_chunk_0",
+    "patent_id": "US10000001",
+    "patent_title": "Automated Manufacturing Control System",
+    "text": "An automated control system for manufacturing processes \n            includes sensors and actuators monitoring production parameters. The system \n            uses feedback control loops maintaining optimal conditions and minimizing \n            defects. Advanced algorithms analyze sensor data predicting failures. The \n            system integrates with existing equipment providing real-time monitoring. Safety mechanisms ensure proper operation and emergency shutdown..",
+    "word_count": 50,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.729887",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000002_chunk_0",
+    "patent_id": "US10000002",
+    "patent_title": "Computer Vision Quality Inspection",
+    "text": "A computer vision system for quality inspection uses image \n            processing algorithms detecting manufacturing defects. The system includes \n            high-resolution cameras and image analysis software. Machine learning models \n            trained on product images improve detection accuracy. The system provides \n            real-time production feedback and generates quality reports. Integration \n            enables automated sorting and rejection of defective products..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.730076",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000003_chunk_0",
+    "patent_id": "US10000003",
+    "patent_title": "Natural Language Processing for Document Analysis",
+    "text": "A natural language processing system employs linguistic \n            algorithms extracting information from unstructured documents. Components \n            include tokenization, part-of-speech tagging, and named entity recognition. Deep learning models identify key concepts and themes. The system supports \n            multiple languages and document formats providing summarization and \n            classification. Applications include legal analysis and business intelligence..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.730427",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000004_chunk_0",
+    "patent_id": "US10000004",
+    "patent_title": "Robotic Process Automation System",
+    "text": "A robotic process automation system automates business \n            processes using software robots mimicking human interactions. The system \n            includes workflow designers and execution engines enabling process creation. Artificial intelligence components handle exceptions and interface changes. The system integrates with enterprise applications providing audit trails. User-friendly interfaces enable business users creating workflows..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.730547",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000005_chunk_0",
+    "patent_id": "US10000005",
+    "patent_title": "Machine Learning System for Patent Analysis",
+    "text": "A machine learning system comprises neural networks \n            processing patent documents to extract technical features. The system \n            includes natural language processing components analyzing patent texts. Deep learning algorithms improve classification accuracy. The system \n            processes large datasets and generates technology trend insights. Components include preprocessing modules, feature extraction algorithms, \n            classification networks, and visualization tools..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.730648",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000006_chunk_0",
+    "patent_id": "US10000006",
+    "patent_title": "Automated Manufacturing Control System",
+    "text": "An automated control system for manufacturing processes \n            includes sensors and actuators monitoring production parameters. The system \n            uses feedback control loops maintaining optimal conditions and minimizing \n            defects. Advanced algorithms analyze sensor data predicting failures. The \n            system integrates with existing equipment providing real-time monitoring. Safety mechanisms ensure proper operation and emergency shutdown..",
+    "word_count": 50,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.730711",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000007_chunk_0",
+    "patent_id": "US10000007",
+    "patent_title": "Computer Vision Quality Inspection",
+    "text": "A computer vision system for quality inspection uses image \n            processing algorithms detecting manufacturing defects. The system includes \n            high-resolution cameras and image analysis software. Machine learning models \n            trained on product images improve detection accuracy. The system provides \n            real-time production feedback and generates quality reports. Integration \n            enables automated sorting and rejection of defective products..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.730775",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000008_chunk_0",
+    "patent_id": "US10000008",
+    "patent_title": "Natural Language Processing for Document Analysis",
+    "text": "A natural language processing system employs linguistic \n            algorithms extracting information from unstructured documents. Components \n            include tokenization, part-of-speech tagging, and named entity recognition. Deep learning models identify key concepts and themes. The system supports \n            multiple languages and document formats providing summarization and \n            classification. Applications include legal analysis and business intelligence..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.730836",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000009_chunk_0",
+    "patent_id": "US10000009",
+    "patent_title": "Robotic Process Automation System",
+    "text": "A robotic process automation system automates business \n            processes using software robots mimicking human interactions. The system \n            includes workflow designers and execution engines enabling process creation. Artificial intelligence components handle exceptions and interface changes. The system integrates with enterprise applications providing audit trails. User-friendly interfaces enable business users creating workflows..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.730897",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000010_chunk_0",
+    "patent_id": "US10000010",
+    "patent_title": "Machine Learning System for Patent Analysis",
+    "text": "A machine learning system comprises neural networks \n            processing patent documents to extract technical features. The system \n            includes natural language processing components analyzing patent texts. Deep learning algorithms improve classification accuracy. The system \n            processes large datasets and generates technology trend insights. Components include preprocessing modules, feature extraction algorithms, \n            classification networks, and visualization tools..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.730960",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000011_chunk_0",
+    "patent_id": "US10000011",
+    "patent_title": "Automated Manufacturing Control System",
+    "text": "An automated control system for manufacturing processes \n            includes sensors and actuators monitoring production parameters. The system \n            uses feedback control loops maintaining optimal conditions and minimizing \n            defects. Advanced algorithms analyze sensor data predicting failures. The \n            system integrates with existing equipment providing real-time monitoring. Safety mechanisms ensure proper operation and emergency shutdown..",
+    "word_count": 50,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731036",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000012_chunk_0",
+    "patent_id": "US10000012",
+    "patent_title": "Computer Vision Quality Inspection",
+    "text": "A computer vision system for quality inspection uses image \n            processing algorithms detecting manufacturing defects. The system includes \n            high-resolution cameras and image analysis software. Machine learning models \n            trained on product images improve detection accuracy. The system provides \n            real-time production feedback and generates quality reports. Integration \n            enables automated sorting and rejection of defective products..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731097",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000013_chunk_0",
+    "patent_id": "US10000013",
+    "patent_title": "Natural Language Processing for Document Analysis",
+    "text": "A natural language processing system employs linguistic \n            algorithms extracting information from unstructured documents. Components \n            include tokenization, part-of-speech tagging, and named entity recognition. Deep learning models identify key concepts and themes. The system supports \n            multiple languages and document formats providing summarization and \n            classification. Applications include legal analysis and business intelligence..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731156",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000014_chunk_0",
+    "patent_id": "US10000014",
+    "patent_title": "Robotic Process Automation System",
+    "text": "A robotic process automation system automates business \n            processes using software robots mimicking human interactions. The system \n            includes workflow designers and execution engines enabling process creation. Artificial intelligence components handle exceptions and interface changes. The system integrates with enterprise applications providing audit trails. User-friendly interfaces enable business users creating workflows..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731211",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000015_chunk_0",
+    "patent_id": "US10000015",
+    "patent_title": "Machine Learning System for Patent Analysis",
+    "text": "A machine learning system comprises neural networks \n            processing patent documents to extract technical features. The system \n            includes natural language processing components analyzing patent texts. Deep learning algorithms improve classification accuracy. The system \n            processes large datasets and generates technology trend insights. Components include preprocessing modules, feature extraction algorithms, \n            classification networks, and visualization tools..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731271",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000016_chunk_0",
+    "patent_id": "US10000016",
+    "patent_title": "Automated Manufacturing Control System",
+    "text": "An automated control system for manufacturing processes \n            includes sensors and actuators monitoring production parameters. The system \n            uses feedback control loops maintaining optimal conditions and minimizing \n            defects. Advanced algorithms analyze sensor data predicting failures. The \n            system integrates with existing equipment providing real-time monitoring. Safety mechanisms ensure proper operation and emergency shutdown..",
+    "word_count": 50,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731337",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000017_chunk_0",
+    "patent_id": "US10000017",
+    "patent_title": "Computer Vision Quality Inspection",
+    "text": "A computer vision system for quality inspection uses image \n            processing algorithms detecting manufacturing defects. The system includes \n            high-resolution cameras and image analysis software. Machine learning models \n            trained on product images improve detection accuracy. The system provides \n            real-time production feedback and generates quality reports. Integration \n            enables automated sorting and rejection of defective products..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731400",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000018_chunk_0",
+    "patent_id": "US10000018",
+    "patent_title": "Natural Language Processing for Document Analysis",
+    "text": "A natural language processing system employs linguistic \n            algorithms extracting information from unstructured documents. Components \n            include tokenization, part-of-speech tagging, and named entity recognition. Deep learning models identify key concepts and themes. The system supports \n            multiple languages and document formats providing summarization and \n            classification. Applications include legal analysis and business intelligence..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731458",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000019_chunk_0",
+    "patent_id": "US10000019",
+    "patent_title": "Robotic Process Automation System",
+    "text": "A robotic process automation system automates business \n            processes using software robots mimicking human interactions. The system \n            includes workflow designers and execution engines enabling process creation. Artificial intelligence components handle exceptions and interface changes. The system integrates with enterprise applications providing audit trails. User-friendly interfaces enable business users creating workflows..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731518",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000020_chunk_0",
+    "patent_id": "US10000020",
+    "patent_title": "Machine Learning System for Patent Analysis",
+    "text": "A machine learning system comprises neural networks \n            processing patent documents to extract technical features. The system \n            includes natural language processing components analyzing patent texts. Deep learning algorithms improve classification accuracy. The system \n            processes large datasets and generates technology trend insights. Components include preprocessing modules, feature extraction algorithms, \n            classification networks, and visualization tools..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731578",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000021_chunk_0",
+    "patent_id": "US10000021",
+    "patent_title": "Automated Manufacturing Control System",
+    "text": "An automated control system for manufacturing processes \n            includes sensors and actuators monitoring production parameters. The system \n            uses feedback control loops maintaining optimal conditions and minimizing \n            defects. Advanced algorithms analyze sensor data predicting failures. The \n            system integrates with existing equipment providing real-time monitoring. Safety mechanisms ensure proper operation and emergency shutdown..",
+    "word_count": 50,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731635",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000022_chunk_0",
+    "patent_id": "US10000022",
+    "patent_title": "Computer Vision Quality Inspection",
+    "text": "A computer vision system for quality inspection uses image \n            processing algorithms detecting manufacturing defects. The system includes \n            high-resolution cameras and image analysis software. Machine learning models \n            trained on product images improve detection accuracy. The system provides \n            real-time production feedback and generates quality reports. Integration \n            enables automated sorting and rejection of defective products..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731694",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000023_chunk_0",
+    "patent_id": "US10000023",
+    "patent_title": "Natural Language Processing for Document Analysis",
+    "text": "A natural language processing system employs linguistic \n            algorithms extracting information from unstructured documents. Components \n            include tokenization, part-of-speech tagging, and named entity recognition. Deep learning models identify key concepts and themes. The system supports \n            multiple languages and document formats providing summarization and \n            classification. Applications include legal analysis and business intelligence..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731752",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000024_chunk_0",
+    "patent_id": "US10000024",
+    "patent_title": "Robotic Process Automation System",
+    "text": "A robotic process automation system automates business \n            processes using software robots mimicking human interactions. The system \n            includes workflow designers and execution engines enabling process creation. Artificial intelligence components handle exceptions and interface changes. The system integrates with enterprise applications providing audit trails. User-friendly interfaces enable business users creating workflows..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731827",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000025_chunk_0",
+    "patent_id": "US10000025",
+    "patent_title": "Machine Learning System for Patent Analysis",
+    "text": "A machine learning system comprises neural networks \n            processing patent documents to extract technical features. The system \n            includes natural language processing components analyzing patent texts. Deep learning algorithms improve classification accuracy. The system \n            processes large datasets and generates technology trend insights. Components include preprocessing modules, feature extraction algorithms, \n            classification networks, and visualization tools..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731909",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000026_chunk_0",
+    "patent_id": "US10000026",
+    "patent_title": "Automated Manufacturing Control System",
+    "text": "An automated control system for manufacturing processes \n            includes sensors and actuators monitoring production parameters. The system \n            uses feedback control loops maintaining optimal conditions and minimizing \n            defects. Advanced algorithms analyze sensor data predicting failures. The \n            system integrates with existing equipment providing real-time monitoring. Safety mechanisms ensure proper operation and emergency shutdown..",
+    "word_count": 50,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.731967",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000027_chunk_0",
+    "patent_id": "US10000027",
+    "patent_title": "Computer Vision Quality Inspection",
+    "text": "A computer vision system for quality inspection uses image \n            processing algorithms detecting manufacturing defects. The system includes \n            high-resolution cameras and image analysis software. Machine learning models \n            trained on product images improve detection accuracy. The system provides \n            real-time production feedback and generates quality reports. Integration \n            enables automated sorting and rejection of defective products..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732027",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000028_chunk_0",
+    "patent_id": "US10000028",
+    "patent_title": "Natural Language Processing for Document Analysis",
+    "text": "A natural language processing system employs linguistic \n            algorithms extracting information from unstructured documents. Components \n            include tokenization, part-of-speech tagging, and named entity recognition. Deep learning models identify key concepts and themes. The system supports \n            multiple languages and document formats providing summarization and \n            classification. Applications include legal analysis and business intelligence..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732118",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000029_chunk_0",
+    "patent_id": "US10000029",
+    "patent_title": "Robotic Process Automation System",
+    "text": "A robotic process automation system automates business \n            processes using software robots mimicking human interactions. The system \n            includes workflow designers and execution engines enabling process creation. Artificial intelligence components handle exceptions and interface changes. The system integrates with enterprise applications providing audit trails. User-friendly interfaces enable business users creating workflows..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732228",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000030_chunk_0",
+    "patent_id": "US10000030",
+    "patent_title": "Machine Learning System for Patent Analysis",
+    "text": "A machine learning system comprises neural networks \n            processing patent documents to extract technical features. The system \n            includes natural language processing components analyzing patent texts. Deep learning algorithms improve classification accuracy. The system \n            processes large datasets and generates technology trend insights. Components include preprocessing modules, feature extraction algorithms, \n            classification networks, and visualization tools..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732301",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000031_chunk_0",
+    "patent_id": "US10000031",
+    "patent_title": "Automated Manufacturing Control System",
+    "text": "An automated control system for manufacturing processes \n            includes sensors and actuators monitoring production parameters. The system \n            uses feedback control loops maintaining optimal conditions and minimizing \n            defects. Advanced algorithms analyze sensor data predicting failures. The \n            system integrates with existing equipment providing real-time monitoring. Safety mechanisms ensure proper operation and emergency shutdown..",
+    "word_count": 50,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732361",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000032_chunk_0",
+    "patent_id": "US10000032",
+    "patent_title": "Computer Vision Quality Inspection",
+    "text": "A computer vision system for quality inspection uses image \n            processing algorithms detecting manufacturing defects. The system includes \n            high-resolution cameras and image analysis software. Machine learning models \n            trained on product images improve detection accuracy. The system provides \n            real-time production feedback and generates quality reports. Integration \n            enables automated sorting and rejection of defective products..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732445",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000033_chunk_0",
+    "patent_id": "US10000033",
+    "patent_title": "Natural Language Processing for Document Analysis",
+    "text": "A natural language processing system employs linguistic \n            algorithms extracting information from unstructured documents. Components \n            include tokenization, part-of-speech tagging, and named entity recognition. Deep learning models identify key concepts and themes. The system supports \n            multiple languages and document formats providing summarization and \n            classification. Applications include legal analysis and business intelligence..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732509",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000034_chunk_0",
+    "patent_id": "US10000034",
+    "patent_title": "Robotic Process Automation System",
+    "text": "A robotic process automation system automates business \n            processes using software robots mimicking human interactions. The system \n            includes workflow designers and execution engines enabling process creation. Artificial intelligence components handle exceptions and interface changes. The system integrates with enterprise applications providing audit trails. User-friendly interfaces enable business users creating workflows..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732567",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000035_chunk_0",
+    "patent_id": "US10000035",
+    "patent_title": "Machine Learning System for Patent Analysis",
+    "text": "A machine learning system comprises neural networks \n            processing patent documents to extract technical features. The system \n            includes natural language processing components analyzing patent texts. Deep learning algorithms improve classification accuracy. The system \n            processes large datasets and generates technology trend insights. Components include preprocessing modules, feature extraction algorithms, \n            classification networks, and visualization tools..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732627",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000036_chunk_0",
+    "patent_id": "US10000036",
+    "patent_title": "Automated Manufacturing Control System",
+    "text": "An automated control system for manufacturing processes \n            includes sensors and actuators monitoring production parameters. The system \n            uses feedback control loops maintaining optimal conditions and minimizing \n            defects. Advanced algorithms analyze sensor data predicting failures. The \n            system integrates with existing equipment providing real-time monitoring. Safety mechanisms ensure proper operation and emergency shutdown..",
+    "word_count": 50,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732686",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000037_chunk_0",
+    "patent_id": "US10000037",
+    "patent_title": "Computer Vision Quality Inspection",
+    "text": "A computer vision system for quality inspection uses image \n            processing algorithms detecting manufacturing defects. The system includes \n            high-resolution cameras and image analysis software. Machine learning models \n            trained on product images improve detection accuracy. The system provides \n            real-time production feedback and generates quality reports. Integration \n            enables automated sorting and rejection of defective products..",
+    "word_count": 52,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732747",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000038_chunk_0",
+    "patent_id": "US10000038",
+    "patent_title": "Natural Language Processing for Document Analysis",
+    "text": "A natural language processing system employs linguistic \n            algorithms extracting information from unstructured documents. Components \n            include tokenization, part-of-speech tagging, and named entity recognition. Deep learning models identify key concepts and themes. The system supports \n            multiple languages and document formats providing summarization and \n            classification. Applications include legal analysis and business intelligence..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732806",
+      "source": "synthetic_patent_corpus"
+    }
+  },
+  {
+    "chunk_id": "US10000039_chunk_0",
+    "patent_id": "US10000039",
+    "patent_title": "Robotic Process Automation System",
+    "text": "A robotic process automation system automates business \n            processes using software robots mimicking human interactions. The system \n            includes workflow designers and execution engines enabling process creation. Artificial intelligence components handle exceptions and interface changes. The system integrates with enterprise applications providing audit trails. User-friendly interfaces enable business users creating workflows..",
+    "word_count": 49,
+    "reference_questions": [
+      {
+        "question": "What is the main system described in this patent?",
+        "type": "definitional",
+        "difficulty": "Beginner",
+        "answerable": true
+      },
+      {
+        "question": "What are the steps in the process?",
+        "type": "procedural",
+        "difficulty": "Intermediate",
+        "answerable": true
+      },
+      {
+        "question": "What problems does this system solve?",
+        "type": "analytical",
+        "difficulty": "Intermediate",
+        "answerable": true
+      }
+    ],
+    "metadata": {
+      "created_at": "2025-10-18T00:46:31.732868",
+      "source": "synthetic_patent_corpus"
+    }
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "learner_id": "learner_001",
+  "current_level": "Beginner",
+  "mastery_scores": {
+    "Beginner": 0.0,
+    "Intermediate": 0.0,
+    "Advanced": 0.0
+  },
+  "topic_performance": {
+    "patent_analysis": {
+      "correct": 3,
+      "total": 5
+    }
+  },
+  "learning_gaps": {},
+  "misconceptions_count": 2,
+  "question_count": 5,
+  "created_at": "2025-10-18T00:46:31.827548",
+  "last_updated": "2025-10-18T00:46:31.827596"
+}

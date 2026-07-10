@@ -1,0 +1,13 @@
+[2025-10-13 09:03:34] INFO: Checking dependencies...
+[2025-10-13 09:03:44] DEBUG: ✓ torch found
+[2025-10-13 09:04:13] DEBUG: ✓ transformers found
+[2025-10-13 09:04:28] DEBUG: ✓ nltk found
+[2025-10-13 09:04:28] DEBUG: ✓ sklearn found
+[2025-10-13 09:04:28] DEBUG: ✓ numpy found
+[2025-10-13 09:04:28] DEBUG: ✓ pandas found
+[2025-10-13 09:04:28] DEBUG: ✓ rouge_score found
+[2025-10-13 09:04:34] DEBUG: ✓ sentence_transformers found
+[2025-10-13 09:04:35] DEBUG: ✓ streamlit found
+[2025-10-13 09:04:35] DEBUG: ✓ plotly found
+[2025-10-13 09:04:35] DEBUG: ✓ requests found
+[2025-10-13 09:04:35] INFO: All dependencies satisfied ✓

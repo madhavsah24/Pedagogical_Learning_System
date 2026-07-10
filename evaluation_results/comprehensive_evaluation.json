@@ -1,0 +1,764 @@
+{
+  "evaluation_date": "2025-11-14T08:32:19.030065",
+  "results": [
+    {
+      "model": "baseline",
+      "results": [
+        {
+          "item_id": "US10000001_chunk_0",
+          "num_questions": 3,
+          "avg_quality": 0.6999999999999998,
+          "questions": [
+            {
+              "question": "What is process?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "What are the key features of the?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "What method is used for algorithm?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000002_chunk_0",
+          "num_questions": 3,
+          "avg_quality": 0.7333333333333334,
+          "questions": [
+            {
+              "question": "What are the advantages of process?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "How does the work?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            },
+            {
+              "question": "What problem does algorithm solve?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000003_chunk_0",
+          "num_questions": 3,
+          "avg_quality": 0.8999999999999999,
+          "questions": [
+            {
+              "question": "What are the key features of method?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            },
+            {
+              "question": "How can machine be implemented?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "What problem does the solve?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000004_chunk_0",
+          "num_questions": 3,
+          "avg_quality": 0.7333333333333333,
+          "questions": [
+            {
+              "question": "How does process work?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            },
+            {
+              "question": "What is the purpose of the?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "What are the key features of algorithm?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000005_chunk_0",
+          "num_questions": 3,
+          "avg_quality": 0.8999999999999999,
+          "questions": [
+            {
+              "question": "What are the advantages of artificial?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            },
+            {
+              "question": "What are the key features of process?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "What method is used for the?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000006_chunk_0",
+          "num_questions": 3,
+          "avg_quality": 0.7999999999999998,
+          "questions": [
+            {
+              "question": "What is the purpose of method?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "What method is used for the?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "How can system be implemented?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000007_chunk_0",
+          "num_questions": 3,
+          "avg_quality": 0.6333333333333333,
+          "questions": [
+            {
+              "question": "What is process?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "How does the work?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "What are the key features of algorithm?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000008_chunk_0",
+          "num_questions": 3,
+          "avg_quality": 0.6333333333333333,
+          "questions": [
+            {
+              "question": "How can process be implemented?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            },
+            {
+              "question": "How does machine work?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            },
+            {
+              "question": "What is the?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000009_chunk_0",
+          "num_questions": 3,
+          "avg_quality": 0.6999999999999998,
+          "questions": [
+            {
+              "question": "What are the key features of method?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            },
+            {
+              "question": "What method is used for the?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            },
+            {
+              "question": "What is deep?",
+              "difficulty": "Intermediate",
+              "type": "template-based"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000010_chunk_0",
+          "num_questions": 3,
+          "avg_quality": 0.8333333333333334,
+          "questions": [
+            {
+              "question": "How does artificial work?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "What is the purpose of process?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            },
+            {
+              "question": "What are the advantages of the?",
+              "difficulty": "Beginner",
+              "type": "template-based"
+            }
+          ]
+        }
+      ],
+      "avg_quality_overall": 0.7566666666666666,
+      "avg_questions_per_text": 3.0
+    },
+    {
+      "model": "pedagogical",
+      "results": [
+        {
+          "item_id": "US10000001_chunk_0",
+          "num_questions": 4,
+          "avg_quality": 0.6499999999999999,
+          "questions": [
+            {
+              "question": "Explain the process of data.",
+              "difficulty": "Intermediate",
+              "type": "difficulty-aware",
+              "entity": "data"
+            },
+            {
+              "question": "What are the steps involved in process?",
+              "difficulty": "Intermediate",
+              "type": "difficulty-aware",
+              "entity": "process"
+            },
+            {
+              "question": "Explain the process of data.",
+              "options": [
+                "The neural network uses deep learning algorithms to improve classification accuracy over time.",
+                "A machine learning system for patent analysis comprises a neural network architecture designed to process and analyze patent documents automatically.",
+                "The system includes natural language processing components that extract key technical features from patent texts.",
+                "The system processes large datasets of patent documents and generates insights about technology trends and patent landscapes."
+              ],
+              "correct_answer_index": 1,
+              "correct_answer": "A machine learning system for patent analysis comprises a neural network architecture designed to process and analyze patent documents automatically.",
+              "type": "multiple_choice",
+              "difficulty": "Intermediate"
+            },
+            {
+              "question": "What are the steps involved in process?",
+              "options": [
+                "A machine learning system for patent analysis comprises a neural network architecture designed to process and analyze patent documents automatically.",
+                "The neural network uses deep learning algorithms to improve classification accuracy over time.",
+                "The system includes natural language processing components that extract key technical features from patent texts.",
+                "The system processes large datasets of patent documents and generates insights about technology trends and patent landscapes."
+              ],
+              "correct_answer_index": 0,
+              "correct_answer": "A machine learning system for patent analysis comprises a neural network architecture designed to process and analyze patent documents automatically.",
+              "type": "multiple_choice",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000002_chunk_0",
+          "num_questions": 7,
+          "avg_quality": 0.4714285714285714,
+          "questions": [
+            {
+              "question": "What is the purpose of safety?",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "Safety"
+            },
+            {
+              "question": "List the main components of data.",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "data"
+            },
+            {
+              "question": "How does data work?",
+              "difficulty": "Intermediate",
+              "type": "difficulty-aware",
+              "entity": "data"
+            },
+            {
+              "question": "Design an improved version of data.",
+              "difficulty": "Advanced",
+              "type": "difficulty-aware",
+              "entity": "data"
+            },
+            {
+              "question": "What is the purpose of safety?",
+              "options": [
+                "The platform uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products.",
+                "A traditional software application",
+                "An automated control platform for manufacturing processes comprises sensors, actuators, and a central processing unit that monitors production parameters in real-time.",
+                "Advanced algorithms analyze sensor data to predict potential failures and automatically adjust machine settings."
+              ],
+              "correct_answer_index": 2,
+              "correct_answer": "An automated control platform for manufacturing processes comprises sensors, actuators, and a central processing unit that monitors production parameters in real-time.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            },
+            {
+              "question": "List the main components of data.",
+              "options": [
+                "Advanced algorithms analyze sensor data to predict potential failures and automatically adjust machine settings.",
+                "An automated control platform for manufacturing processes comprises sensors, actuators, and a central processing unit that monitors production parameters in real-time.",
+                "The platform uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products.",
+                "This is not mentioned in the patent."
+              ],
+              "correct_answer_index": 1,
+              "correct_answer": "An automated control platform for manufacturing processes comprises sensors, actuators, and a central processing unit that monitors production parameters in real-time.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            },
+            {
+              "question": "How does data work?",
+              "options": [
+                "It uses conventional methods only",
+                "The platform uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products.",
+                "Advanced algorithms analyze sensor data to predict potential failures and automatically adjust machine settings.",
+                "An automated control platform for manufacturing processes comprises sensors, actuators, and a central processing unit that monitors production parameters in real-time."
+              ],
+              "correct_answer_index": 3,
+              "correct_answer": "An automated control platform for manufacturing processes comprises sensors, actuators, and a central processing unit that monitors production parameters in real-time.",
+              "type": "multiple_choice",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000003_chunk_0",
+          "num_questions": 2,
+          "avg_quality": 0.6,
+          "questions": [
+            {
+              "question": "Identify the key features of the.",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "The"
+            },
+            {
+              "question": "Identify the key features of the.",
+              "options": [
+                "The system provides real-time feedback to production lines and generates quality reports for manufacturing procedure optimization.",
+                "A computer vision system for automated quality inspection utilizes advanced image procedureing methods to detect defects in manufactured products.",
+                "The system includes high-resolution cameras, illumination systems, and image analysis software that can identify various types of defects.",
+                "Integration with existing production systems enables automated sorting and rejection of defective products.."
+              ],
+              "correct_answer_index": 1,
+              "correct_answer": "A computer vision system for automated quality inspection utilizes advanced image procedureing methods to detect defects in manufactured products.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000004_chunk_0",
+          "num_questions": 8,
+          "avg_quality": 0.47500000000000003,
+          "questions": [
+            {
+              "question": "List the main components of model.",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "model"
+            },
+            {
+              "question": "What is applications?",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "Applications"
+            },
+            {
+              "question": "Explain the process of applications.",
+              "difficulty": "Intermediate",
+              "type": "difficulty-aware",
+              "entity": "Applications"
+            },
+            {
+              "question": "How does process work?",
+              "difficulty": "Intermediate",
+              "type": "difficulty-aware",
+              "entity": "process"
+            },
+            {
+              "question": "Why is data more effective than alternatives?",
+              "difficulty": "Advanced",
+              "type": "difficulty-aware",
+              "entity": "data"
+            },
+            {
+              "question": "List the main components of model.",
+              "options": [
+                "The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components.",
+                "The system supports multiple languages and document formats, providing automated summarization and classification capabilities.",
+                "Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+                "A natural language processing system for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents."
+              ],
+              "correct_answer_index": 3,
+              "correct_answer": "A natural language processing system for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            },
+            {
+              "question": "What is applications?",
+              "options": [
+                "A natural language processing system for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents.",
+                "The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components.",
+                "The system supports multiple languages and document formats, providing automated summarization and classification capabilities.",
+                "Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources.."
+              ],
+              "correct_answer_index": 0,
+              "correct_answer": "A natural language processing system for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            },
+            {
+              "question": "Explain the process of applications.",
+              "options": [
+                "A natural language processing system for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents.",
+                "The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components.",
+                "The system supports multiple languages and document formats, providing automated summarization and classification capabilities.",
+                "Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources.."
+              ],
+              "correct_answer_index": 0,
+              "correct_answer": "A natural language processing system for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents.",
+              "type": "multiple_choice",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000005_chunk_0",
+          "num_questions": 2,
+          "avg_quality": 0.6,
+          "questions": [
+            {
+              "question": "Analyze the computational complexity of artificial.",
+              "difficulty": "Advanced",
+              "type": "difficulty-aware",
+              "entity": "Artificial"
+            },
+            {
+              "question": "Analyze the computational complexity of artificial.",
+              "options": [
+                "The platform comprises workflow designers, execution engines, and monitoring tools that enable creation and management of automated processes.",
+                "Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces.",
+                "A robotic process automation platform automates repetitive business processes using software robots that mimic human interactions with computer applications.",
+                "User-friendly interfaces enable business users to create and modify automation workflows without programming expertise.."
+              ],
+              "correct_answer_index": 2,
+              "correct_answer": "A robotic process automation platform automates repetitive business processes using software robots that mimic human interactions with computer applications.",
+              "type": "multiple_choice",
+              "difficulty": "Advanced"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000006_chunk_0",
+          "num_questions": 6,
+          "avg_quality": 0.4333333333333333,
+          "questions": [
+            {
+              "question": "Define network.",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "network"
+            },
+            {
+              "question": "Identify the key features of method.",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "method"
+            },
+            {
+              "question": "What are the steps involved in network?",
+              "difficulty": "Intermediate",
+              "type": "difficulty-aware",
+              "entity": "network"
+            },
+            {
+              "question": "Define network.",
+              "options": [
+                "The system procedurees large datasets of patent documents and generates insights about technology trends and patent landscapes.",
+                "A machine learning system for patent analysis comprises a neural network architecture designed to procedure and analyze patent documents automatically.",
+                "The system includes natural language procedureing components that extract key technical features from patent texts.",
+                "The neural network uses deep learning methods to improve classification accuracy over time."
+              ],
+              "correct_answer_index": 1,
+              "correct_answer": "A machine learning system for patent analysis comprises a neural network architecture designed to procedure and analyze patent documents automatically.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            },
+            {
+              "question": "Identify the key features of method.",
+              "options": [
+                "The system procedurees large datasets of patent documents and generates insights about technology trends and patent landscapes.",
+                "A machine learning system for patent analysis comprises a neural network architecture designed to procedure and analyze patent documents automatically.",
+                "The neural network uses deep learning methods to improve classification accuracy over time.",
+                "The system includes natural language procedureing components that extract key technical features from patent texts."
+              ],
+              "correct_answer_index": 1,
+              "correct_answer": "A machine learning system for patent analysis comprises a neural network architecture designed to procedure and analyze patent documents automatically.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            },
+            {
+              "question": "What are the steps involved in network?",
+              "options": [
+                "The system includes natural language procedureing components that extract key technical features from patent texts.",
+                "The system procedurees large datasets of patent documents and generates insights about technology trends and patent landscapes.",
+                "A machine learning system for patent analysis comprises a neural network architecture designed to procedure and analyze patent documents automatically.",
+                "The neural network uses deep learning methods to improve classification accuracy over time."
+              ],
+              "correct_answer_index": 2,
+              "correct_answer": "A machine learning system for patent analysis comprises a neural network architecture designed to procedure and analyze patent documents automatically.",
+              "type": "multiple_choice",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000007_chunk_0",
+          "num_questions": 2,
+          "avg_quality": 0.7,
+          "questions": [
+            {
+              "question": "What is the purpose of safety?",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "Safety"
+            },
+            {
+              "question": "What is the purpose of safety?",
+              "options": [
+                "The control system integrates with existing manufacturing equipment and provides real-time monitoring capabilities.",
+                "Advanced algorithms analyze sensor data to predict potential failures and automatically adjust machine settings.",
+                "A traditional software application",
+                "The system uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products."
+              ],
+              "correct_answer_index": 0,
+              "correct_answer": "The control system integrates with existing manufacturing equipment and provides real-time monitoring capabilities.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000008_chunk_0",
+          "num_questions": 7,
+          "avg_quality": 0.5714285714285714,
+          "questions": [
+            {
+              "question": "Identify the key features of data.",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "data"
+            },
+            {
+              "question": "Explain the process of process.",
+              "difficulty": "Intermediate",
+              "type": "difficulty-aware",
+              "entity": "process"
+            },
+            {
+              "question": "How does integration work?",
+              "difficulty": "Intermediate",
+              "type": "difficulty-aware",
+              "entity": "Integration"
+            },
+            {
+              "question": "Evaluate the performance of integration.",
+              "difficulty": "Advanced",
+              "type": "difficulty-aware",
+              "entity": "Integration"
+            },
+            {
+              "question": "Identify the key features of data.",
+              "options": [
+                "A computer vision platform for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products.",
+                "Integration with existing production platforms enables automated sorting and rejection of defective products..",
+                "The platform provides real-time feedback to production lines and generates quality reports for manufacturing process optimization.",
+                "The platform comprises high-resolution cameras, illumination platforms, and image analysis software that can identify various types of defects."
+              ],
+              "correct_answer_index": 0,
+              "correct_answer": "A computer vision platform for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            },
+            {
+              "question": "Explain the process of process.",
+              "options": [
+                "The platform comprises high-resolution cameras, illumination platforms, and image analysis software that can identify various types of defects.",
+                "Integration with existing production platforms enables automated sorting and rejection of defective products..",
+                "A computer vision platform for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products.",
+                "The platform provides real-time feedback to production lines and generates quality reports for manufacturing process optimization."
+              ],
+              "correct_answer_index": 2,
+              "correct_answer": "A computer vision platform for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products.",
+              "type": "multiple_choice",
+              "difficulty": "Intermediate"
+            },
+            {
+              "question": "How does integration work?",
+              "options": [
+                "A computer vision platform for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products.",
+                "The platform provides real-time feedback to production lines and generates quality reports for manufacturing process optimization.",
+                "The platform comprises high-resolution cameras, illumination platforms, and image analysis software that can identify various types of defects.",
+                "Integration with existing production platforms enables automated sorting and rejection of defective products.."
+              ],
+              "correct_answer_index": 0,
+              "correct_answer": "A computer vision platform for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products.",
+              "type": "multiple_choice",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000009_chunk_0",
+          "num_questions": 7,
+          "avg_quality": 0.5,
+          "questions": [
+            {
+              "question": "What is the purpose of applications?",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "Applications"
+            },
+            {
+              "question": "Identify the key features of model.",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "model"
+            },
+            {
+              "question": "Compare the with traditional methods.",
+              "difficulty": "Intermediate",
+              "type": "difficulty-aware",
+              "entity": "The"
+            },
+            {
+              "question": "Describe the implementation of applications.",
+              "difficulty": "Intermediate",
+              "type": "difficulty-aware",
+              "entity": "Applications"
+            },
+            {
+              "question": "What is the purpose of applications?",
+              "options": [
+                "A natural language procedureing system for document analysis employs advanced linguistic methods to extract meaningful information from unstructured text documents.",
+                "The system supports multiple languages and document formats, providing automated summarization and classification capabilities.",
+                "The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components.",
+                "Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources.."
+              ],
+              "correct_answer_index": 0,
+              "correct_answer": "A natural language procedureing system for document analysis employs advanced linguistic methods to extract meaningful information from unstructured text documents.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            },
+            {
+              "question": "Identify the key features of model.",
+              "options": [
+                "Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+                "The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components.",
+                "The system supports multiple languages and document formats, providing automated summarization and classification capabilities.",
+                "A natural language procedureing system for document analysis employs advanced linguistic methods to extract meaningful information from unstructured text documents."
+              ],
+              "correct_answer_index": 3,
+              "correct_answer": "A natural language procedureing system for document analysis employs advanced linguistic methods to extract meaningful information from unstructured text documents.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            },
+            {
+              "question": "Compare the with traditional methods.",
+              "options": [
+                "A natural language procedureing system for document analysis employs advanced linguistic methods to extract meaningful information from unstructured text documents.",
+                "The system supports multiple languages and document formats, providing automated summarization and classification capabilities.",
+                "The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components.",
+                "Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources.."
+              ],
+              "correct_answer_index": 0,
+              "correct_answer": "A natural language procedureing system for document analysis employs advanced linguistic methods to extract meaningful information from unstructured text documents.",
+              "type": "multiple_choice",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "item_id": "US10000010_chunk_0",
+          "num_questions": 4,
+          "avg_quality": 0.6,
+          "questions": [
+            {
+              "question": "List the main components of system.",
+              "difficulty": "Beginner",
+              "type": "difficulty-aware",
+              "entity": "system"
+            },
+            {
+              "question": "Compare process with traditional methods.",
+              "difficulty": "Intermediate",
+              "type": "difficulty-aware",
+              "entity": "process"
+            },
+            {
+              "question": "List the main components of system.",
+              "options": [
+                "A robotic process automation system automates repetitive business processes using software robots that mimic human interactions with computer applications.",
+                "The system includes workflow designers, execution engines, and monitoring tools that enable creation and management of automated processes.",
+                "Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces.",
+                "User-friendly interfaces enable business users to create and modify automation workflows without programming expertise.."
+              ],
+              "correct_answer_index": 0,
+              "correct_answer": "A robotic process automation system automates repetitive business processes using software robots that mimic human interactions with computer applications.",
+              "type": "multiple_choice",
+              "difficulty": "Beginner"
+            },
+            {
+              "question": "Compare process with traditional methods.",
+              "options": [
+                "Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces.",
+                "A robotic process automation system automates repetitive business processes using software robots that mimic human interactions with computer applications.",
+                "User-friendly interfaces enable business users to create and modify automation workflows without programming expertise..",
+                "The system includes workflow designers, execution engines, and monitoring tools that enable creation and management of automated processes."
+              ],
+              "correct_answer_index": 1,
+              "correct_answer": "A robotic process automation system automates repetitive business processes using software robots that mimic human interactions with computer applications.",
+              "type": "multiple_choice",
+              "difficulty": "Intermediate"
+            }
+          ]
+        }
+      ],
+      "avg_quality_overall": 0.5601190476190475,
+      "avg_questions_per_text": 4.9
+    }
+  ],
+  "summary": {
+    "total_items_tested": 10,
+    "models_compared": [
+      "baseline",
+      "pedagogical"
+    ]
+  }
+}

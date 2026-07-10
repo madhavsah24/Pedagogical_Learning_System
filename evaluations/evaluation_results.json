@@ -1,0 +1,441 @@
+{
+  "individual_evaluations": [
+    {
+      "question": "What is the purpose of Deep?",
+      "scores": {
+        "answerability": {
+          "score": 0.3333333333333333,
+          "details": {
+            "overlap_ratio": 0.3333333333333333,
+            "min_required": 0.3,
+            "status": "not_answerable"
+          }
+        },
+        "clarity": {
+          "score": 1.0,
+          "details": {
+            "structure_score": 1.0,
+            "vocabulary_score": 1.0,
+            "status": "clear"
+          }
+        },
+        "difficulty_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_difficulty": "Beginner",
+            "stated_difficulty": "Beginner",
+            "confidence": 1.0,
+            "aligned": true
+          }
+        },
+        "bloom_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_level": "UNDERSTAND",
+            "expected_level": "UNDERSTAND",
+            "confidence": 0.5,
+            "aligned": true
+          }
+        }
+      },
+      "overall_score": 0.8333333333333333,
+      "quality_rating": "Excellent",
+      "recommendation": "Improve content word overlap with source text",
+      "question_index": 0
+    },
+    {
+      "question": "What are the key differences between Components and alternatives?",
+      "scores": {
+        "answerability": {
+          "score": 0.0,
+          "details": {
+            "overlap_ratio": 0.16666666666666666,
+            "min_required": 0.3,
+            "status": "not_answerable"
+          }
+        },
+        "clarity": {
+          "score": 0.8518518518518519,
+          "details": {
+            "structure_score": 1.0,
+            "vocabulary_score": 0.6296296296296295,
+            "status": "clear"
+          }
+        },
+        "difficulty_alignment": {
+          "score": 0.0,
+          "details": {
+            "predicted_difficulty": "Beginner",
+            "stated_difficulty": "Intermediate",
+            "confidence": 1.0,
+            "aligned": false
+          }
+        },
+        "bloom_alignment": {
+          "score": 0.5,
+          "details": {
+            "predicted_level": "UNDERSTAND",
+            "expected_level": "ANALYZE",
+            "confidence": 0.5,
+            "aligned": false
+          }
+        }
+      },
+      "overall_score": 0.33796296296296297,
+      "quality_rating": "Poor",
+      "recommendation": "Improve content word overlap with source text",
+      "question_index": 1
+    },
+    {
+      "question": "What are the key differences between Components and alternatives?",
+      "scores": {
+        "answerability": {
+          "score": 0.0,
+          "details": {
+            "overlap_ratio": 0.16666666666666666,
+            "min_required": 0.3,
+            "status": "not_answerable"
+          }
+        },
+        "clarity": {
+          "score": 0.8518518518518519,
+          "details": {
+            "structure_score": 1.0,
+            "vocabulary_score": 0.6296296296296295,
+            "status": "clear"
+          }
+        },
+        "difficulty_alignment": {
+          "score": 0.0,
+          "details": {
+            "predicted_difficulty": "Beginner",
+            "stated_difficulty": "Intermediate",
+            "confidence": 1.0,
+            "aligned": false
+          }
+        },
+        "bloom_alignment": {
+          "score": 0.5,
+          "details": {
+            "predicted_level": "UNDERSTAND",
+            "expected_level": "ANALYZE",
+            "confidence": 0.5,
+            "aligned": false
+          }
+        }
+      },
+      "overall_score": 0.33796296296296297,
+      "quality_rating": "Poor",
+      "recommendation": "Improve content word overlap with source text",
+      "question_index": 2
+    },
+    {
+      "question": "How would you implement Advanced?",
+      "scores": {
+        "answerability": {
+          "score": 0.0,
+          "details": {
+            "overlap_ratio": 0.25,
+            "min_required": 0.3,
+            "status": "not_answerable"
+          }
+        },
+        "clarity": {
+          "score": 0.8933333333333333,
+          "details": {
+            "structure_score": 1.0,
+            "vocabulary_score": 0.7333333333333334,
+            "status": "clear"
+          }
+        },
+        "difficulty_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_difficulty": "Intermediate",
+            "stated_difficulty": "Intermediate",
+            "confidence": 1.0,
+            "aligned": true
+          }
+        },
+        "bloom_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_level": "APPLY",
+            "expected_level": "APPLY",
+            "confidence": 1.0,
+            "aligned": true
+          }
+        }
+      },
+      "overall_score": 0.7233333333333334,
+      "quality_rating": "Good",
+      "recommendation": "Improve content word overlap with source text",
+      "question_index": 3
+    },
+    {
+      "question": "What is the purpose of Machine?",
+      "scores": {
+        "answerability": {
+          "score": 0.3333333333333333,
+          "details": {
+            "overlap_ratio": 0.3333333333333333,
+            "min_required": 0.3,
+            "status": "not_answerable"
+          }
+        },
+        "clarity": {
+          "score": 0.9888888888888889,
+          "details": {
+            "structure_score": 1.0,
+            "vocabulary_score": 0.9722222222222222,
+            "status": "clear"
+          }
+        },
+        "difficulty_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_difficulty": "Beginner",
+            "stated_difficulty": "Beginner",
+            "confidence": 1.0,
+            "aligned": true
+          }
+        },
+        "bloom_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_level": "UNDERSTAND",
+            "expected_level": "UNDERSTAND",
+            "confidence": 0.5,
+            "aligned": true
+          }
+        }
+      },
+      "overall_score": 0.8305555555555555,
+      "quality_rating": "Excellent",
+      "recommendation": "Improve content word overlap with source text",
+      "question_index": 4
+    },
+    {
+      "question": "How would you implement system?",
+      "scores": {
+        "answerability": {
+          "score": 0.0,
+          "details": {
+            "overlap_ratio": 0.25,
+            "min_required": 0.3,
+            "status": "not_answerable"
+          }
+        },
+        "clarity": {
+          "score": 0.9199999999999999,
+          "details": {
+            "structure_score": 1.0,
+            "vocabulary_score": 0.7999999999999999,
+            "status": "clear"
+          }
+        },
+        "difficulty_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_difficulty": "Intermediate",
+            "stated_difficulty": "Intermediate",
+            "confidence": 1.0,
+            "aligned": true
+          }
+        },
+        "bloom_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_level": "APPLY",
+            "expected_level": "APPLY",
+            "confidence": 1.0,
+            "aligned": true
+          }
+        }
+      },
+      "overall_score": 0.73,
+      "quality_rating": "Good",
+      "recommendation": "Improve content word overlap with source text",
+      "question_index": 5
+    },
+    {
+      "question": "What are the key differences between system and alternatives?",
+      "scores": {
+        "answerability": {
+          "score": 0.0,
+          "details": {
+            "overlap_ratio": 0.16666666666666666,
+            "min_required": 0.3,
+            "status": "not_answerable"
+          }
+        },
+        "clarity": {
+          "score": 0.8814814814814815,
+          "details": {
+            "structure_score": 1.0,
+            "vocabulary_score": 0.7037037037037037,
+            "status": "clear"
+          }
+        },
+        "difficulty_alignment": {
+          "score": 0.0,
+          "details": {
+            "predicted_difficulty": "Beginner",
+            "stated_difficulty": "Intermediate",
+            "confidence": 1.0,
+            "aligned": false
+          }
+        },
+        "bloom_alignment": {
+          "score": 0.5,
+          "details": {
+            "predicted_level": "UNDERSTAND",
+            "expected_level": "ANALYZE",
+            "confidence": 0.5,
+            "aligned": false
+          }
+        }
+      },
+      "overall_score": 0.3453703703703704,
+      "quality_rating": "Poor",
+      "recommendation": "Improve content word overlap with source text",
+      "question_index": 6
+    },
+    {
+      "question": "What are the key differences between The and alternatives?",
+      "scores": {
+        "answerability": {
+          "score": 0.0,
+          "details": {
+            "overlap_ratio": 0.2,
+            "min_required": 0.3,
+            "status": "not_answerable"
+          }
+        },
+        "clarity": {
+          "score": 0.9037037037037037,
+          "details": {
+            "structure_score": 1.0,
+            "vocabulary_score": 0.7592592592592592,
+            "status": "clear"
+          }
+        },
+        "difficulty_alignment": {
+          "score": 0.0,
+          "details": {
+            "predicted_difficulty": "Beginner",
+            "stated_difficulty": "Intermediate",
+            "confidence": 1.0,
+            "aligned": false
+          }
+        },
+        "bloom_alignment": {
+          "score": 0.5,
+          "details": {
+            "predicted_level": "UNDERSTAND",
+            "expected_level": "ANALYZE",
+            "confidence": 0.5,
+            "aligned": false
+          }
+        }
+      },
+      "overall_score": 0.3509259259259259,
+      "quality_rating": "Poor",
+      "recommendation": "Improve content word overlap with source text",
+      "question_index": 7
+    },
+    {
+      "question": "How would you implement Components?",
+      "scores": {
+        "answerability": {
+          "score": 0.0,
+          "details": {
+            "overlap_ratio": 0.25,
+            "min_required": 0.3,
+            "status": "not_answerable"
+          }
+        },
+        "clarity": {
+          "score": 0.8666666666666667,
+          "details": {
+            "structure_score": 1.0,
+            "vocabulary_score": 0.6666666666666667,
+            "status": "clear"
+          }
+        },
+        "difficulty_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_difficulty": "Intermediate",
+            "stated_difficulty": "Intermediate",
+            "confidence": 1.0,
+            "aligned": true
+          }
+        },
+        "bloom_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_level": "APPLY",
+            "expected_level": "APPLY",
+            "confidence": 1.0,
+            "aligned": true
+          }
+        }
+      },
+      "overall_score": 0.7166666666666667,
+      "quality_rating": "Good",
+      "recommendation": "Improve content word overlap with source text",
+      "question_index": 8
+    },
+    {
+      "question": "What is the purpose of Artificial?",
+      "scores": {
+        "answerability": {
+          "score": 0.3333333333333333,
+          "details": {
+            "overlap_ratio": 0.3333333333333333,
+            "min_required": 0.3,
+            "status": "not_answerable"
+          }
+        },
+        "clarity": {
+          "score": 0.9555555555555555,
+          "details": {
+            "structure_score": 1.0,
+            "vocabulary_score": 0.8888888888888888,
+            "status": "clear"
+          }
+        },
+        "difficulty_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_difficulty": "Beginner",
+            "stated_difficulty": "Beginner",
+            "confidence": 1.0,
+            "aligned": true
+          }
+        },
+        "bloom_alignment": {
+          "score": 1.0,
+          "details": {
+            "predicted_level": "UNDERSTAND",
+            "expected_level": "UNDERSTAND",
+            "confidence": 0.5,
+            "aligned": true
+          }
+        }
+      },
+      "overall_score": 0.8222222222222222,
+      "quality_rating": "Excellent",
+      "recommendation": "Improve content word overlap with source text",
+      "question_index": 9
+    }
+  ],
+  "statistics": {
+    "total_evaluated": 10,
+    "mean_score": 0.6028333333333333,
+    "std_score": 0.2160615489519783,
+    "min_score": 0.33796296296296297,
+    "max_score": 0.8333333333333333
+  }
+}

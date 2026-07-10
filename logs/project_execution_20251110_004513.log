@@ -1,0 +1,133 @@
+[2025-11-10 00:45:13] INFO: ============================================================
+[2025-11-10 00:45:13] INFO: STARTING PERSONALIZED PATENT QUESTION GENERATOR
+[2025-11-10 00:45:13] INFO: ============================================================
+[2025-11-10 00:45:13] INFO: Project: Pedagogically Aligned Question Generation with Personalized Learning
+[2025-11-10 00:45:13] INFO: Novel Features: Adaptive models, learner profiling, misconception detection
+[2025-11-10 00:45:13] INFO: Checking dependencies...
+[2025-11-10 00:45:15] DEBUG: ✓ torch found
+[2025-11-10 00:45:16] DEBUG: ✓ transformers found
+[2025-11-10 00:45:18] DEBUG: ✓ nltk found
+[2025-11-10 00:45:18] DEBUG: ✓ sklearn found
+[2025-11-10 00:45:18] DEBUG: ✓ numpy found
+[2025-11-10 00:45:18] DEBUG: ✓ pandas found
+[2025-11-10 00:45:18] DEBUG: ✓ rouge_score found
+[2025-11-10 00:45:20] DEBUG: ✓ sentence_transformers found
+[2025-11-10 00:45:20] DEBUG: ✓ streamlit found
+[2025-11-10 00:45:20] DEBUG: ✓ plotly found
+[2025-11-10 00:45:20] DEBUG: ✓ requests found
+[2025-11-10 00:45:20] DEBUG: ✓ sentencepiece found
+[2025-11-10 00:45:20] INFO: All dependencies satisfied ✓
+[2025-11-10 00:45:20] INFO: 
+Starting Week 1...
+[2025-11-10 00:45:20] INFO: ============================================================
+[2025-11-10 00:45:20] INFO: WEEK 1: Data Collection and Preprocessing
+[2025-11-10 00:45:20] INFO: ============================================================
+[2025-11-10 00:45:20] INFO: Executing data collection and preprocessing script...
+[2025-11-10 00:45:20] INFO: Week 1 completed: Dataset created with 100 patents
+[2025-11-10 00:45:20] INFO: Week 1 completed successfully ✓
+[2025-11-10 00:45:20] INFO: 
+Starting Week 2...
+[2025-11-10 00:45:20] INFO: ============================================================
+[2025-11-10 00:45:20] INFO: WEEK 2: Novel Adaptive Pedagogical NLP Model
+[2025-11-10 00:45:20] INFO: ============================================================
+[2025-11-10 00:45:20] INFO: Step 1: Initializing complexity analyzer...
+[2025-11-10 00:45:20] INFO: Sample text complexity score: 0.52
+[2025-11-10 00:45:20] INFO: Step 2: Initializing adaptive template generator...
+[2025-11-10 00:45:20] INFO: Generated 3 adaptive templates
+[2025-11-10 00:45:20] INFO: Step 3: Loading novel pedagogical model...
+[2025-11-10 00:45:26] INFO: Novel Adaptive Pedagogical Model ready
+[2025-11-10 00:45:26] INFO: Week 2 completed: Adaptive model framework established
+[2025-11-10 00:45:26] INFO: Week 2 completed successfully ✓
+[2025-11-10 00:45:26] INFO: 
+Starting Week 2.5...
+[2025-11-10 00:45:26] INFO: ============================================================
+[2025-11-10 00:45:26] INFO: WEEK 2.5: Learner Modeling and Personalization
+[2025-11-10 00:45:26] INFO: ============================================================
+[2025-11-10 00:45:26] INFO: Step 1: Creating sample learner profiles...
+[2025-11-10 00:45:26] INFO: Created 3 sample learner profiles
+[2025-11-10 00:45:26] INFO: Step 2: Simulating learning activities...
+[2025-11-10 00:45:26] INFO: Learner mastery (Beginner): 1.00
+[2025-11-10 00:45:26] INFO: Learner gaps: ['patent_process']
+[2025-11-10 00:45:26] INFO: Step 3: Initializing adaptive sequencer...
+[2025-11-10 00:45:26] INFO: Adaptive question sequencer ready
+[2025-11-10 00:45:26] INFO: Step 4: Testing misconception detection...
+[2025-11-10 00:45:26] INFO: Misconception detector initialized
+[2025-11-10 00:45:26] INFO: Week 2.5 completed: Personalization framework established
+[2025-11-10 00:45:26] INFO: Week 2.5 completed successfully ✓
+[2025-11-10 00:45:26] INFO: 
+Starting Week 3...
+[2025-11-10 00:45:26] INFO: ============================================================
+[2025-11-10 00:45:26] INFO: WEEK 3: Enhanced Pedagogical Alignment with MCQ
+[2025-11-10 00:45:26] INFO: ============================================================
+[2025-11-10 00:45:26] INFO: Step 1: Testing difficulty classifier...
+[2025-11-10 00:45:26] INFO: Question: What is a patent?... -> Beginner
+[2025-11-10 00:45:26] INFO: Question: How does the prior art search process wo... -> Intermediate
+[2025-11-10 00:45:26] INFO: Question: Design an optimal patent examination str... -> Advanced
+[2025-11-10 00:45:26] INFO: Step 2: Testing pedagogical pipeline...
+[2025-11-10 00:45:33] INFO: Generated 8 pedagogically aligned questions
+[2025-11-10 00:45:33] INFO: Week 3 completed: Pedagogical alignment framework enhanced
+[2025-11-10 00:45:33] INFO: Week 3 completed successfully ✓
+[2025-11-10 00:45:33] INFO: 
+Starting Week 4...
+[2025-11-10 00:45:33] INFO: ============================================================
+[2025-11-10 00:45:33] INFO: WEEK 4: Comprehensive Evaluation and Personalized Demo
+[2025-11-10 00:45:33] INFO: ============================================================
+[2025-11-10 00:45:33] INFO: Step 1: Running comprehensive evaluation...
+[2025-11-10 00:45:41] INFO: Comprehensive evaluation completed
+[2025-11-10 00:45:41] INFO: Step 2: Demo applications ready:
+[2025-11-10 00:45:41] INFO:   - Personalized Learning Interface
+[2025-11-10 00:45:41] INFO:   - Adaptive Question Generation
+[2025-11-10 00:45:41] INFO:   - Learner Progress Tracking
+[2025-11-10 00:45:41] INFO:   - Misconception Analysis
+[2025-11-10 00:45:41] INFO: To launch the personalized demo, run:
+[2025-11-10 00:45:41] INFO:   streamlit run personalized_learning_demo.py
+[2025-11-10 00:45:41] INFO: Week 4 completed: System ready for deployment
+[2025-11-10 00:45:41] INFO: Week 4 completed successfully ✓
+[2025-11-10 00:45:41] INFO: 
+Starting Week 5...
+[2025-11-10 00:45:41] INFO: ============================================================
+[2025-11-10 00:45:41] INFO: WEEK 5: Novel Features Enhancement
+[2025-11-10 00:45:41] INFO: ============================================================
+[2025-11-10 00:45:41] INFO: Step 1: Initializing Ultra-Novel System...
+[2025-11-10 00:45:41] INFO: This includes 14 cutting-edge features:
+[2025-11-10 00:45:41] INFO:   - Multi-Modal Learning
+[2025-11-10 00:45:41] INFO:   - Contrastive Learning
+[2025-11-10 00:45:41] INFO:   - Meta-Learning (MAML)
+[2025-11-10 00:45:41] INFO:   - Cognitive State Tracking
+[2025-11-10 00:45:41] INFO:   - Knowledge Graphs
+[2025-11-10 00:45:41] INFO:   - Neural Architecture Search
+[2025-11-10 00:45:41] INFO:   - RL Sequencing
+[2025-11-10 00:45:41] INFO:   - Transfer Learning
+[2025-11-10 00:45:41] INFO:   - Adversarial Generation
+[2025-11-10 00:45:41] INFO:   - Curriculum Learning
+[2025-11-10 00:45:41] INFO:   - Explainable AI
+[2025-11-10 00:45:41] INFO:   - Peer Learning Network
+[2025-11-10 00:45:41] INFO:   - Emotion-Aware Adaptation
+[2025-11-10 00:45:41] INFO:   - IRT Calibration
+[2025-11-10 00:45:41] INFO: 
+Step 2: Running comprehensive demo...
+[2025-11-10 00:45:48] ERROR: Week 5 failed: Tensors must have same number of dimensions: got 1 and 2
+[2025-11-10 00:45:48] ERROR: Traceback (most recent call last):
+  File "C:\Users\madha\OneDrive\Desktop\AI\og\run_project.py", line 290, in run_week5_novel_features
+    demo_ultra_novel_system()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\madha\OneDrive\Desktop\AI\og\novel_features_enhancement.py", line 1882, in demo_ultra_novel_system
+    session_results = system.complete_learning_session(
+        learner_profile,
+        patent_text,
+        num_rounds=2
+    )
+  File "C:\Users\madha\OneDrive\Desktop\AI\og\novel_features_enhancement.py", line 1768, in complete_learning_session
+    cognitive_state = self.cognitive_tracker.update_state(
+        response_features,
+        response_time,
+        1.0 if correct else 0.0
+    )
+  File "C:\Users\madha\OneDrive\Desktop\AI\og\novel_features_enhancement.py", line 280, in update_state
+    interaction_features = torch.cat([
+        response_features,
+        torch.tensor([response_time, accuracy]).unsqueeze(0)
+    ], dim=-1)
+RuntimeError: Tensors must have same number of dimensions: got 1 and 2
+
+[2025-11-10 00:45:48] ERROR: Week 5 failed ✗

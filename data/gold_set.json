@@ -1,0 +1,1952 @@
+[
+  {
+    "patent_id": "US10000001",
+    "title": "Machine Learning System for Patent Analysis",
+    "chunk_id": "US10000001_chunk_0",
+    "text": "A machine learning system for patent analysis comprises a neural network architecture designed to process and analyze patent documents automatically. The system includes natural language processing components that extract key technical features from patent texts. The neural network uses deep learning algorithms to improve classification accuracy over time. The system processes large datasets of patent documents and generates insights about technology trends and patent landscapes. Key components include text preprocessing modules, feature extraction algorithms, classification networks, and visualization tools for presenting analysis results..",
+    "word_count": 83,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000002",
+    "title": "Automated Control System for Manufacturing Processes",
+    "chunk_id": "US10000002_chunk_0",
+    "text": "An automated control platform for manufacturing processes comprises sensors, actuators, and a central processing unit that monitors production parameters in real-time. The platform uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products. Advanced algorithms analyze sensor data to predict potential failures and automatically adjust machine settings. The control platform integrates with existing manufacturing equipment and provides real-time monitoring capabilities. Safety mechanisms ensure proper operation and emergency shutdown procedures when abnormal conditions are detected..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000003",
+    "title": "Computer Vision System for Quality Inspection",
+    "chunk_id": "US10000003_chunk_0",
+    "text": "A computer vision system for automated quality inspection utilizes advanced image procedureing methods to detect defects in manufactured products. The system includes high-resolution cameras, illumination systems, and image analysis software that can identify various types of defects. Machine learning models are trained on large datasets of product images to improve detection accuracy. The system provides real-time feedback to production lines and generates quality reports for manufacturing procedure optimization. Integration with existing production systems enables automated sorting and rejection of defective products..",
+    "word_count": 81,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000004",
+    "title": "Natural Language Processing for Document Analysis",
+    "chunk_id": "US10000004_chunk_0",
+    "text": "A natural language processing system for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents. The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components. Deep learning models process document content to identify key concepts, relationships, and themes. The system supports multiple languages and document formats, providing automated summarization and classification capabilities. Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+    "word_count": 76,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000005",
+    "title": "Robotic Process Automation System",
+    "chunk_id": "US10000005_chunk_0",
+    "text": "A robotic process automation platform automates repetitive business processes using software robots that mimic human interactions with computer applications. The platform comprises workflow designers, execution engines, and monitoring tools that enable creation and management of automated processes. Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces. The platform integrates with various enterprise applications and provides audit trails for compliance. User-friendly interfaces enable business users to create and modify automation workflows without programming expertise..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000006",
+    "title": "Machine Learning System for Patent Analysis",
+    "chunk_id": "US10000006_chunk_0",
+    "text": "A machine learning system for patent analysis comprises a neural network architecture designed to procedure and analyze patent documents automatically. The system includes natural language procedureing components that extract key technical features from patent texts. The neural network uses deep learning methods to improve classification accuracy over time. The system procedurees large datasets of patent documents and generates insights about technology trends and patent landscapes. Key components include text preprocedureing modules, feature extraction methods, classification networks, and visualization tools for presenting analysis results..",
+    "word_count": 83,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000007",
+    "title": "Automated Control System for Manufacturing Processes",
+    "chunk_id": "US10000007_chunk_0",
+    "text": "An automated control system for manufacturing processes includes sensors, actuators, and a central processing unit that monitors production parameters in real-time. The system uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products. Advanced algorithms analyze sensor data to predict potential failures and automatically adjust machine settings. The control system integrates with existing manufacturing equipment and provides real-time monitoring capabilities. Safety mechanisms ensure proper operation and emergency shutdown procedures when abnormal conditions are detected..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000008",
+    "title": "Computer Vision System for Quality Inspection",
+    "chunk_id": "US10000008_chunk_0",
+    "text": "A computer vision platform for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products. The platform comprises high-resolution cameras, illumination platforms, and image analysis software that can identify various types of defects. Machine learning models are trained on large datasets of product images to improve detection accuracy. The platform provides real-time feedback to production lines and generates quality reports for manufacturing process optimization. Integration with existing production platforms enables automated sorting and rejection of defective products..",
+    "word_count": 81,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000009",
+    "title": "Natural Language Processing for Document Analysis",
+    "chunk_id": "US10000009_chunk_0",
+    "text": "A natural language procedureing system for document analysis employs advanced linguistic methods to extract meaningful information from unstructured text documents. The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components. Deep learning models procedure document content to identify key concepts, relationships, and themes. The system supports multiple languages and document formats, providing automated summarization and classification capabilities. Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+    "word_count": 76,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000010",
+    "title": "Robotic Process Automation System",
+    "chunk_id": "US10000010_chunk_0",
+    "text": "A robotic process automation system automates repetitive business processes using software robots that mimic human interactions with computer applications. The system includes workflow designers, execution engines, and monitoring tools that enable creation and management of automated processes. Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces. The system integrates with various enterprise applications and provides audit trails for compliance. User-friendly interfaces enable business users to create and modify automation workflows without programming expertise..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000011",
+    "title": "Machine Learning System for Patent Analysis",
+    "chunk_id": "US10000011_chunk_0",
+    "text": "A machine learning platform for patent analysis comprises a neural network architecture designed to process and analyze patent documents automatically. The platform comprises natural language processing components that extract key technical features from patent texts. The neural network uses deep learning algorithms to improve classification accuracy over time. The platform processes large datasets of patent documents and generates insights about technology trends and patent landscapes. Key components include text preprocessing modules, feature extraction algorithms, classification networks, and visualization tools for presenting analysis results..",
+    "word_count": 83,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000012",
+    "title": "Automated Control System for Manufacturing Processes",
+    "chunk_id": "US10000012_chunk_0",
+    "text": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central procedureing unit that monitors production parameters in real-time. The system uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products. Advanced methods analyze sensor data to predict potential failures and automatically adjust machine settings. The control system integrates with existing manufacturing equipment and provides real-time monitoring capabilities. Safety mechanisms ensure proper operation and emergency shutdown procedures when abnormal conditions are detected..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000013",
+    "title": "Computer Vision System for Quality Inspection",
+    "chunk_id": "US10000013_chunk_0",
+    "text": "A computer vision system for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products. The system includes high-resolution cameras, illumination systems, and image analysis software that can identify various types of defects. Machine learning models are trained on large datasets of product images to improve detection accuracy. The system provides real-time feedback to production lines and generates quality reports for manufacturing process optimization. Integration with existing production systems enables automated sorting and rejection of defective products..",
+    "word_count": 81,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000014",
+    "title": "Natural Language Processing for Document Analysis",
+    "chunk_id": "US10000014_chunk_0",
+    "text": "A natural language processing platform for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents. The platform comprises tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components. Deep learning models process document content to identify key concepts, relationships, and themes. The platform supports multiple languages and document formats, providing automated summarization and classification capabilities. Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+    "word_count": 76,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000015",
+    "title": "Robotic Process Automation System",
+    "chunk_id": "US10000015_chunk_0",
+    "text": "A robotic procedure automation system automates repetitive business procedurees using software robots that mimic human interactions with computer applications. The system includes workflow designers, execution engines, and monitoring tools that enable creation and management of automated procedurees. Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces. The system integrates with various enterprise applications and provides audit trails for compliance. User-friendly interfaces enable business users to create and modify automation workflows without programming expertise..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000016",
+    "title": "Machine Learning System for Patent Analysis",
+    "chunk_id": "US10000016_chunk_0",
+    "text": "A machine learning system for patent analysis comprises a neural network architecture designed to process and analyze patent documents automatically. The system includes natural language processing components that extract key technical features from patent texts. The neural network uses deep learning algorithms to improve classification accuracy over time. The system processes large datasets of patent documents and generates insights about technology trends and patent landscapes. Key components include text preprocessing modules, feature extraction algorithms, classification networks, and visualization tools for presenting analysis results..",
+    "word_count": 83,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000017",
+    "title": "Automated Control System for Manufacturing Processes",
+    "chunk_id": "US10000017_chunk_0",
+    "text": "An automated control platform for manufacturing processes comprises sensors, actuators, and a central processing unit that monitors production parameters in real-time. The platform uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products. Advanced algorithms analyze sensor data to predict potential failures and automatically adjust machine settings. The control platform integrates with existing manufacturing equipment and provides real-time monitoring capabilities. Safety mechanisms ensure proper operation and emergency shutdown procedures when abnormal conditions are detected..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000018",
+    "title": "Computer Vision System for Quality Inspection",
+    "chunk_id": "US10000018_chunk_0",
+    "text": "A computer vision system for automated quality inspection utilizes advanced image procedureing methods to detect defects in manufactured products. The system includes high-resolution cameras, illumination systems, and image analysis software that can identify various types of defects. Machine learning models are trained on large datasets of product images to improve detection accuracy. The system provides real-time feedback to production lines and generates quality reports for manufacturing procedure optimization. Integration with existing production systems enables automated sorting and rejection of defective products..",
+    "word_count": 81,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000019",
+    "title": "Natural Language Processing for Document Analysis",
+    "chunk_id": "US10000019_chunk_0",
+    "text": "A natural language processing system for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents. The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components. Deep learning models process document content to identify key concepts, relationships, and themes. The system supports multiple languages and document formats, providing automated summarization and classification capabilities. Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+    "word_count": 76,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000020",
+    "title": "Robotic Process Automation System",
+    "chunk_id": "US10000020_chunk_0",
+    "text": "A robotic process automation platform automates repetitive business processes using software robots that mimic human interactions with computer applications. The platform comprises workflow designers, execution engines, and monitoring tools that enable creation and management of automated processes. Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces. The platform integrates with various enterprise applications and provides audit trails for compliance. User-friendly interfaces enable business users to create and modify automation workflows without programming expertise..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000021",
+    "title": "Machine Learning System for Patent Analysis",
+    "chunk_id": "US10000021_chunk_0",
+    "text": "A machine learning system for patent analysis comprises a neural network architecture designed to procedure and analyze patent documents automatically. The system includes natural language procedureing components that extract key technical features from patent texts. The neural network uses deep learning methods to improve classification accuracy over time. The system procedurees large datasets of patent documents and generates insights about technology trends and patent landscapes. Key components include text preprocedureing modules, feature extraction methods, classification networks, and visualization tools for presenting analysis results..",
+    "word_count": 83,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000022",
+    "title": "Automated Control System for Manufacturing Processes",
+    "chunk_id": "US10000022_chunk_0",
+    "text": "An automated control system for manufacturing processes includes sensors, actuators, and a central processing unit that monitors production parameters in real-time. The system uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products. Advanced algorithms analyze sensor data to predict potential failures and automatically adjust machine settings. The control system integrates with existing manufacturing equipment and provides real-time monitoring capabilities. Safety mechanisms ensure proper operation and emergency shutdown procedures when abnormal conditions are detected..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000023",
+    "title": "Computer Vision System for Quality Inspection",
+    "chunk_id": "US10000023_chunk_0",
+    "text": "A computer vision platform for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products. The platform comprises high-resolution cameras, illumination platforms, and image analysis software that can identify various types of defects. Machine learning models are trained on large datasets of product images to improve detection accuracy. The platform provides real-time feedback to production lines and generates quality reports for manufacturing process optimization. Integration with existing production platforms enables automated sorting and rejection of defective products..",
+    "word_count": 81,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000024",
+    "title": "Natural Language Processing for Document Analysis",
+    "chunk_id": "US10000024_chunk_0",
+    "text": "A natural language procedureing system for document analysis employs advanced linguistic methods to extract meaningful information from unstructured text documents. The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components. Deep learning models procedure document content to identify key concepts, relationships, and themes. The system supports multiple languages and document formats, providing automated summarization and classification capabilities. Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+    "word_count": 76,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000025",
+    "title": "Robotic Process Automation System",
+    "chunk_id": "US10000025_chunk_0",
+    "text": "A robotic process automation system automates repetitive business processes using software robots that mimic human interactions with computer applications. The system includes workflow designers, execution engines, and monitoring tools that enable creation and management of automated processes. Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces. The system integrates with various enterprise applications and provides audit trails for compliance. User-friendly interfaces enable business users to create and modify automation workflows without programming expertise..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000026",
+    "title": "Machine Learning System for Patent Analysis",
+    "chunk_id": "US10000026_chunk_0",
+    "text": "A machine learning platform for patent analysis comprises a neural network architecture designed to process and analyze patent documents automatically. The platform comprises natural language processing components that extract key technical features from patent texts. The neural network uses deep learning algorithms to improve classification accuracy over time. The platform processes large datasets of patent documents and generates insights about technology trends and patent landscapes. Key components include text preprocessing modules, feature extraction algorithms, classification networks, and visualization tools for presenting analysis results..",
+    "word_count": 83,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000027",
+    "title": "Automated Control System for Manufacturing Processes",
+    "chunk_id": "US10000027_chunk_0",
+    "text": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central procedureing unit that monitors production parameters in real-time. The system uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products. Advanced methods analyze sensor data to predict potential failures and automatically adjust machine settings. The control system integrates with existing manufacturing equipment and provides real-time monitoring capabilities. Safety mechanisms ensure proper operation and emergency shutdown procedures when abnormal conditions are detected..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000028",
+    "title": "Computer Vision System for Quality Inspection",
+    "chunk_id": "US10000028_chunk_0",
+    "text": "A computer vision system for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products. The system includes high-resolution cameras, illumination systems, and image analysis software that can identify various types of defects. Machine learning models are trained on large datasets of product images to improve detection accuracy. The system provides real-time feedback to production lines and generates quality reports for manufacturing process optimization. Integration with existing production systems enables automated sorting and rejection of defective products..",
+    "word_count": 81,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000029",
+    "title": "Natural Language Processing for Document Analysis",
+    "chunk_id": "US10000029_chunk_0",
+    "text": "A natural language processing platform for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents. The platform comprises tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components. Deep learning models process document content to identify key concepts, relationships, and themes. The platform supports multiple languages and document formats, providing automated summarization and classification capabilities. Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+    "word_count": 76,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000030",
+    "title": "Robotic Process Automation System",
+    "chunk_id": "US10000030_chunk_0",
+    "text": "A robotic procedure automation system automates repetitive business procedurees using software robots that mimic human interactions with computer applications. The system includes workflow designers, execution engines, and monitoring tools that enable creation and management of automated procedurees. Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces. The system integrates with various enterprise applications and provides audit trails for compliance. User-friendly interfaces enable business users to create and modify automation workflows without programming expertise..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000031",
+    "title": "Machine Learning System for Patent Analysis",
+    "chunk_id": "US10000031_chunk_0",
+    "text": "A machine learning system for patent analysis comprises a neural network architecture designed to process and analyze patent documents automatically. The system includes natural language processing components that extract key technical features from patent texts. The neural network uses deep learning algorithms to improve classification accuracy over time. The system processes large datasets of patent documents and generates insights about technology trends and patent landscapes. Key components include text preprocessing modules, feature extraction algorithms, classification networks, and visualization tools for presenting analysis results..",
+    "word_count": 83,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000032",
+    "title": "Automated Control System for Manufacturing Processes",
+    "chunk_id": "US10000032_chunk_0",
+    "text": "An automated control platform for manufacturing processes comprises sensors, actuators, and a central processing unit that monitors production parameters in real-time. The platform uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products. Advanced algorithms analyze sensor data to predict potential failures and automatically adjust machine settings. The control platform integrates with existing manufacturing equipment and provides real-time monitoring capabilities. Safety mechanisms ensure proper operation and emergency shutdown procedures when abnormal conditions are detected..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000033",
+    "title": "Computer Vision System for Quality Inspection",
+    "chunk_id": "US10000033_chunk_0",
+    "text": "A computer vision system for automated quality inspection utilizes advanced image procedureing methods to detect defects in manufactured products. The system includes high-resolution cameras, illumination systems, and image analysis software that can identify various types of defects. Machine learning models are trained on large datasets of product images to improve detection accuracy. The system provides real-time feedback to production lines and generates quality reports for manufacturing procedure optimization. Integration with existing production systems enables automated sorting and rejection of defective products..",
+    "word_count": 81,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000034",
+    "title": "Natural Language Processing for Document Analysis",
+    "chunk_id": "US10000034_chunk_0",
+    "text": "A natural language processing system for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents. The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components. Deep learning models process document content to identify key concepts, relationships, and themes. The system supports multiple languages and document formats, providing automated summarization and classification capabilities. Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+    "word_count": 76,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000035",
+    "title": "Robotic Process Automation System",
+    "chunk_id": "US10000035_chunk_0",
+    "text": "A robotic process automation platform automates repetitive business processes using software robots that mimic human interactions with computer applications. The platform comprises workflow designers, execution engines, and monitoring tools that enable creation and management of automated processes. Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces. The platform integrates with various enterprise applications and provides audit trails for compliance. User-friendly interfaces enable business users to create and modify automation workflows without programming expertise..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000036",
+    "title": "Machine Learning System for Patent Analysis",
+    "chunk_id": "US10000036_chunk_0",
+    "text": "A machine learning system for patent analysis comprises a neural network architecture designed to procedure and analyze patent documents automatically. The system includes natural language procedureing components that extract key technical features from patent texts. The neural network uses deep learning methods to improve classification accuracy over time. The system procedurees large datasets of patent documents and generates insights about technology trends and patent landscapes. Key components include text preprocedureing modules, feature extraction methods, classification networks, and visualization tools for presenting analysis results..",
+    "word_count": 83,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000037",
+    "title": "Automated Control System for Manufacturing Processes",
+    "chunk_id": "US10000037_chunk_0",
+    "text": "An automated control system for manufacturing processes includes sensors, actuators, and a central processing unit that monitors production parameters in real-time. The system uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products. Advanced algorithms analyze sensor data to predict potential failures and automatically adjust machine settings. The control system integrates with existing manufacturing equipment and provides real-time monitoring capabilities. Safety mechanisms ensure proper operation and emergency shutdown procedures when abnormal conditions are detected..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "An automated control system for manufacturing processes includes sensors, actuators, and a central p...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000038",
+    "title": "Computer Vision System for Quality Inspection",
+    "chunk_id": "US10000038_chunk_0",
+    "text": "A computer vision platform for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products. The platform comprises high-resolution cameras, illumination platforms, and image analysis software that can identify various types of defects. Machine learning models are trained on large datasets of product images to improve detection accuracy. The platform provides real-time feedback to production lines and generates quality reports for manufacturing process optimization. Integration with existing production platforms enables automated sorting and rejection of defective products..",
+    "word_count": 81,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A computer vision platform for automated quality inspection utilizes advanced image processing algor...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000039",
+    "title": "Natural Language Processing for Document Analysis",
+    "chunk_id": "US10000039_chunk_0",
+    "text": "A natural language procedureing system for document analysis employs advanced linguistic methods to extract meaningful information from unstructured text documents. The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components. Deep learning models procedure document content to identify key concepts, relationships, and themes. The system supports multiple languages and document formats, providing automated summarization and classification capabilities. Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+    "word_count": 76,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A natural language procedureing system for document analysis employs advanced linguistic methods to ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000040",
+    "title": "Robotic Process Automation System",
+    "chunk_id": "US10000040_chunk_0",
+    "text": "A robotic process automation system automates repetitive business processes using software robots that mimic human interactions with computer applications. The system includes workflow designers, execution engines, and monitoring tools that enable creation and management of automated processes. Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces. The system integrates with various enterprise applications and provides audit trails for compliance. User-friendly interfaces enable business users to create and modify automation workflows without programming expertise..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A robotic process automation system automates repetitive business processes using software robots th...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000041",
+    "title": "Machine Learning System for Patent Analysis",
+    "chunk_id": "US10000041_chunk_0",
+    "text": "A machine learning platform for patent analysis comprises a neural network architecture designed to process and analyze patent documents automatically. The platform comprises natural language processing components that extract key technical features from patent texts. The neural network uses deep learning algorithms to improve classification accuracy over time. The platform processes large datasets of patent documents and generates insights about technology trends and patent landscapes. Key components include text preprocessing modules, feature extraction algorithms, classification networks, and visualization tools for presenting analysis results..",
+    "word_count": 83,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A machine learning platform for patent analysis comprises a neural network architecture designed to ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000042",
+    "title": "Automated Control System for Manufacturing Processes",
+    "chunk_id": "US10000042_chunk_0",
+    "text": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central procedureing unit that monitors production parameters in real-time. The system uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products. Advanced methods analyze sensor data to predict potential failures and automatically adjust machine settings. The control system integrates with existing manufacturing equipment and provides real-time monitoring capabilities. Safety mechanisms ensure proper operation and emergency shutdown procedures when abnormal conditions are detected..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "An automated control system for manufacturing procedurees includes sensors, actuators, and a central...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000043",
+    "title": "Computer Vision System for Quality Inspection",
+    "chunk_id": "US10000043_chunk_0",
+    "text": "A computer vision system for automated quality inspection utilizes advanced image processing algorithms to detect defects in manufactured products. The system includes high-resolution cameras, illumination systems, and image analysis software that can identify various types of defects. Machine learning models are trained on large datasets of product images to improve detection accuracy. The system provides real-time feedback to production lines and generates quality reports for manufacturing process optimization. Integration with existing production systems enables automated sorting and rejection of defective products..",
+    "word_count": 81,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image processing algorit...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000044",
+    "title": "Natural Language Processing for Document Analysis",
+    "chunk_id": "US10000044_chunk_0",
+    "text": "A natural language processing platform for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents. The platform comprises tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components. Deep learning models process document content to identify key concepts, relationships, and themes. The platform supports multiple languages and document formats, providing automated summarization and classification capabilities. Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+    "word_count": 76,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A natural language processing platform for document analysis employs advanced linguistic algorithms ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000045",
+    "title": "Robotic Process Automation System",
+    "chunk_id": "US10000045_chunk_0",
+    "text": "A robotic procedure automation system automates repetitive business procedurees using software robots that mimic human interactions with computer applications. The system includes workflow designers, execution engines, and monitoring tools that enable creation and management of automated procedurees. Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces. The system integrates with various enterprise applications and provides audit trails for compliance. User-friendly interfaces enable business users to create and modify automation workflows without programming expertise..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A robotic procedure automation system automates repetitive business procedurees using software robot...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000046",
+    "title": "Machine Learning System for Patent Analysis",
+    "chunk_id": "US10000046_chunk_0",
+    "text": "A machine learning system for patent analysis comprises a neural network architecture designed to process and analyze patent documents automatically. The system includes natural language processing components that extract key technical features from patent texts. The neural network uses deep learning algorithms to improve classification accuracy over time. The system processes large datasets of patent documents and generates insights about technology trends and patent landscapes. Key components include text preprocessing modules, feature extraction algorithms, classification networks, and visualization tools for presenting analysis results..",
+    "word_count": 83,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A machine learning system for patent analysis comprises a neural network architecture designed to pr...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000047",
+    "title": "Automated Control System for Manufacturing Processes",
+    "chunk_id": "US10000047_chunk_0",
+    "text": "An automated control platform for manufacturing processes comprises sensors, actuators, and a central processing unit that monitors production parameters in real-time. The platform uses feedback control loops to maintain optimal operating conditions and minimize defects in manufactured products. Advanced algorithms analyze sensor data to predict potential failures and automatically adjust machine settings. The control platform integrates with existing manufacturing equipment and provides real-time monitoring capabilities. Safety mechanisms ensure proper operation and emergency shutdown procedures when abnormal conditions are detected..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "An automated control platform for manufacturing processes comprises sensors, actuators, and a centra...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000048",
+    "title": "Computer Vision System for Quality Inspection",
+    "chunk_id": "US10000048_chunk_0",
+    "text": "A computer vision system for automated quality inspection utilizes advanced image procedureing methods to detect defects in manufactured products. The system includes high-resolution cameras, illumination systems, and image analysis software that can identify various types of defects. Machine learning models are trained on large datasets of product images to improve detection accuracy. The system provides real-time feedback to production lines and generates quality reports for manufacturing procedure optimization. Integration with existing production systems enables automated sorting and rejection of defective products..",
+    "word_count": 81,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A computer vision system for automated quality inspection utilizes advanced image procedureing metho...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000049",
+    "title": "Natural Language Processing for Document Analysis",
+    "chunk_id": "US10000049_chunk_0",
+    "text": "A natural language processing system for document analysis employs advanced linguistic algorithms to extract meaningful information from unstructured text documents. The system includes tokenization, part-of-speech tagging, named entity recognition, and semantic analysis components. Deep learning models process document content to identify key concepts, relationships, and themes. The system supports multiple languages and document formats, providing automated summarization and classification capabilities. Applications include legal document analysis, scientific literature review, and business intelligence gathering from textual data sources..",
+    "word_count": 76,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A natural language processing system for document analysis employs advanced linguistic algorithms to...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  },
+  {
+    "patent_id": "US10000050",
+    "title": "Robotic Process Automation System",
+    "chunk_id": "US10000050_chunk_0",
+    "text": "A robotic process automation platform automates repetitive business processes using software robots that mimic human interactions with computer applications. The platform comprises workflow designers, execution engines, and monitoring tools that enable creation and management of automated processes. Artificial intelligence components allow robots to handle exceptions and adapt to changes in application interfaces. The platform integrates with various enterprise applications and provides audit trails for compliance. User-friendly interfaces enable business users to create and modify automation workflows without programming expertise..",
+    "word_count": 79,
+    "seed_questions": [
+      {
+        "question": "What is the main purpose of this system?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "How does this technology work?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Beginner",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the key components described?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What problem does this system solve?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Intermediate",
+        "type": "rule-based"
+      },
+      {
+        "question": "What are the advantages of this approach?",
+        "answer_span": "A robotic process automation platform automates repetitive business processes using software robots ...",
+        "difficulty": "Advanced",
+        "type": "rule-based"
+      }
+    ]
+  }
+]
